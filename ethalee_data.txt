@@ -1,0 +1,1329 @@
+label	col_00	col_01	col_02	col_03	col_04	col_05	col_06	col_07	col_08	col_09	col_10	col_11
+5	776 m/(s^2)	0.5219	MOTOR SPORTS	Boxing	0.0101	693	317	248	0.5312 mph	469	fABRICE	0.3888
+1	798 m/(s^2)	0.6714	VOLLEYBALL	badminton	0.4136	-190	419	983	0.8675 mph	816	Lise	0.5568
+5	894 m/(s^2)	0.633	motor sports	soccer	0.3281	538	279	492	0.5665 mph	356	Fabrice	0.4254
+0	284 m/(s^2)	0.1844	ice hockey	volleyball, motor sports	1.0588	476	695	733	1.1259 mph	87	Vani	0.1389
+5	945 m/(s^2)	0.5063	motor sports	track & field	0.3668	654	119	477	0.5345 mph	305	Fabrice	0.2807
+4	643 m/(s^2)	0.7369	soccer	running	-0.0484	240	457	773	0.2974 mph	780	Tony	0.0747
+1	943 m/(s^2)	0.6956	volleyball	FOOTBALL	0.4325	107	407	960	0.8429 mph	847	Lise	0.7365
+0	220 m/(s^2)	0.1441	ice hockey	motor sports	0.9735	518	722	760	0.9285 mph	193	Vani	0.0126
+3	852 m/(s^2)	0.1068	baseball	baseball	0.3174	77	-5	38	0.1681 mph	676	Eriq	0.799
+6	4 m/(s^2)	0.8323	badminton	golf	0.765	842	863	130	0.541 mph	46	Inan	0.3911
+0	-24 m/(s^2)	0.3703	ice hockey	tennis	0.8395	504	759	722	0.7063 mph	120	Vani	-0.0187
+0	191 m/(s^2)	0.3457	ice hockey	motor sports	0.8699	None	762	852	0.9781 mph	76	Vani	-0.0942
+3	746 m/(s^2)	0.2408	baseball	baseball	0.387	73	205	220	0.4809 mph	853	Michael	0.8069
+2	219 m/(s^2)	0.1824	boxing	basketball		608	982	667	0.1458 mph	539	Reilly	0.9446
+3	650 m/(s^2)	0.1591	baseball	baseball	0.3854	8	40	325	0.3392 mph	638	Michael	0.7545
+2	220 m/(s^2)	0.3055	basketball	basketball	0.5315	509	927	772	0.2138 mph	420	Tony	0.9661
+2	461 m/(s^2)	0.2541	football	basketball	0.6178	765	None	486	-0.0205 mph	600	Tony	0.9052
+0	193 m/(s^2)	0.2897	ice hockey	golf	0.9092	52	899	770	1.1056 mph	58	Vani	-0.1075
+6	141 m/(s^2)	0.8601	golf	badminton	0.787	1025	738	356	0.6064 mph	-59	Lise	0.4119
+2	354 m/(s^2)	0.3605	football	tennis, motor sports	0.5151	815	826	593	0.0518 mph	708	Reilly	1.0654
+4	676 m/(s^2)	0.6704	tennis	running	0.1149	225	243	739	0.2261 mph	791	Tony	0.2242
+3	1007 m/(s^2)	0.0756	baseball	baseball	0.3747	-99	-10	237	0.2708 mph	939	Michael	0.6703
+1	847 m/(s^2)	0.8829	volleyball	football	0.414	463	727	872	0.9127 mph	765	Lise	0.5994
+1	543 m/(s^2)	0.7582	volleyball	badminton	0.5348	460	479	1115	0.6469 mph	925	Lise	0.7188
+3	545 m/(s^2)	0.1127	baseball	baseball	0.5415	227	-26	-53	0.2327 mph	1018	Michael	0.8122
+6	73 m/(s^2)	0.7813	track & field	badminton	0.7758	1029	662	396	0.6651 mph	224	Inan	0.5756
+1	621 m/(s^2)	0.7381	volleyball	badminton	0.5985	458	557	846	0.6543 mph	849	Lise	0.8595
+1	1186 m/(s^2)	0.698	volleyball	golf	0.4774	242	609	763	0.8505 mph	931	Lise	0.7306
+4	645 m/(s^2)	0.6406	soccer		-0.1057	265	253	642	0.4864 mph	649	Tony	0.1556
+6	228 m/(s^2)	0.9001	running	golf	0.6749	1204	644	144	0.5443 mph	115	Inan	0.4105
+2	318 m/(s^2)	0.4228	football	basketball	0.7435	942	809	309	0.1032 mph	332	Reilly	0.9651
+2	130 m/(s^2)	0.3809	Basketball	baseball	0.7416	658	951	569	0.0066 mph	580	Reilly	0.7509
+0	94 m/(s^2)	0.2647	ice hockey	motor sports, tennis	0.9365	585	860	981	1.0565 mph	273	Sam	0.0563
+5	967 m/(s^2)	0.6745	boxing	ice hockey, soccer	0.1139	762	86	434	0.4333 mph	314	Fabrice	0.4121
+5	798 m/(s^2)	0.6369	motor sports	boxing, ice hockey	0.0336	543	100	393	0.4337 mph	487	Fabrice	0.5513
+6	57 m/(s^2)	0.8601	running	golf	0.7767	1129	631	394	0.7335 mph	49	Inan	0.6062
+0	419 m/(s^2)	0.0337	ice hockey	tennis	0.7251	437	934	607	1.0706 mph	113	Sam	-0.199
+5	793 m/(s^2)	0.5255	motor sports	boxing, soccer	-0.0129	489	159	400	0.3841 mph	349	Fabrice	0.2845
+0	94 m/(s^2)	0.3153	ice hockey	motor sports, tennis	0.9824	667	815	748	1.0831 mph	76	Vani	-0.0637
+1	1142 m/(s^2)	0.8934	volleyball	badminton	0.5366	283	630	1118	0.7655 mph	836	Lise	0.5236
+4	520 m/(s^2)	0.7183	soccer	running	0.2963	41	254	807	0.3451 mph	774	Tony	0.084
+3	595 m/(s^2)	0.1702	Baseball	baseball	0.3368	127	84	None	0.3933 mph	734	Eriq	0.6616
+3	762 m/(s^2)	0.0435	baseball	baseball	0.4388	-41	61	122	0.3166 mph	598	Michael	0.6641
+5	864 m/(s^2)	0.8547	boxing	soccer	0.2234	803	184	718	0.5059 mph	194	Fabrice	0.311
+1	918 m/(s^2)	0.9437	volleyball	badminton	0.5971	384	515	1020	0.77 mph	960	Lise	0.701
+4	690 m/(s^2)	0.6277	SOCCER	running	0.1335	300	338	568	0.1533 mph	379	Tony	0.1584
+4	661 m/(s^2)	0.488	football	running	0.0443	141	379	619	0.3186 mph	655	Tony	0.142
+5	992 m/(s^2)	0.7051	motor sports	ice hockey	0.0912	732	66	440	0.769 mph	558	Fabrice	0.3747
+5	774 m/(s^2)	0.4788	?	ice hockey, soccer	0.2084	671	277	358	0.5227 mph	542	Fabrice	0.3213
+1	723 m/(s^2)	0.5224	volleyball	motor sports, volleyball	0.6781	303	371	964	0.7013 mph	823	Lise	0.5047
+0	212 m/(s^2)	0.127	ice hockey	Tennis, Volleyball	0.9534	350	964	842	0.9149 mph	267	Sam	0.0531
+1	1088 m/(s^2)	0.6936	volleyball	football	0.6149	128	533	904	N/A	1124	Lise	0.8048
+4	413 m/(s^2)	0.6034	tennis	running	0.1318	3	522	575	0.2571 mph	651	Tony	0.3596
+4	564 m/(s^2)	0.731	soccer	running	0.2926	502	84	723	0.3168 mph	481	INAN	0.1267
+4	609 m/(s^2)	0.7088	soccer	?	0.1119	-14	343	748	0.2327 mph	592	Tony	0.2094
+6	28 m/(s^2)	0.7217	running	golf	0.7264	895	556	75	0.5712 mph	-4	Inan	0.5266
+0	105 m/(s^2)	0.1197	ice hockey	volleyball, tennis	1.1035	435	819	785	1.0774 mph	120	Sam	-0.1242
+5	994 m/(s^2)		motor sports	boxing, soccer	0.0803	554	225	34	0.3373 mph	529	Fabrice	0.4836
+4	634 m/(s^2)	0.7987	tennis	running	0.1101	292	417	699	0.174 mph	518	Tony	0.2119
+1	817 m/(s^2)	0.6847	volleyball	badminton	0.4969	285	485	1174	0.9468 mph	1067	Lise	0.4959
+1	1043 m/(s^2)	0.8351	volleyball	badminton	0.6585	252	390	954	0.9319 mph	842	Lise	0.7382
+6	187 m/(s^2)	1.0033	badminton	golf	0.5971	749	676	109	0.6546 mph	-111	Inan	0.3749
+1	963 m/(s^2)	0.8222	volleyball	football	0.6337	444	447	1127	0.7616 mph	664	Lise	0.8847
+1	1180 m/(s^2)	0.7376	volleyball	badminton	0.402	222	709	989	0.8727 mph	968	Lise	0.4508
+2	317 m/(s^2)	0.4513	basketball	track & field	0.6425	858	847	596	-0.1641 mph	550	Reilly	0.9997
+5	1035 m/(s^2)	0.3303	basketball	track & field	0.2564	713	70	516	0.6043 mph	514	Fabrice	0.2403
+3	918 m/(s^2)	0.2562	baseball	baseball	0.4763	51	240	-67	0.5195 mph	729	Chris	0.8529
+4	586 m/(s^2)	0.8806	tennis	running	0.2257	171	205	795	0.2212 mph	750	Tony	0.3597
+4	757 m/(s^2)	0.6629	tennis	running	0.0679	541	459	824	0.4759 mph	837	Tony	0.1152
+5	866 m/(s^2)	0.4173	Boxing	ice hockey, boxing	0.1854	795	174	391	0.4177 mph	542	Fabrice	0.1256
+3	768 m/(s^2)	0.1053	tennis	baseball	0.3071	28	8	204	0.3076 mph	792	Michael	0.663
+5	944 m/(s^2)	0.4149	motor sports	ice hockey, boxing	0.0656	527	246	361	0.5607 mph	659	Fabrice	0.428
+2	592 m/(s^2)	0.5556	football	basketball	0.648	1041	958	604	-0.2175 mph	671	Reilly	0.951
+2	463 m/(s^2)	0.4568	basketball	basketball	0.6988	972	917	383	0.2101 mph	357	Chris	1.0399
+4	489 m/(s^2)	0.7714	soccer	running	0.0166	319	448	810	N/A	567	Tony	0.2197
+1	805 m/(s^2)	0.8564	volleyball	badminton	0.5834	171	539	929	0.768 mph	939	Lise	0.7019
+0	284 m/(s^2)	0.5098	ice hockey	tennis, motor sports	0.9221	764	1017	740	0.9737 mph	134	Sam	-0.0082
+3	605 m/(s^2)	0.0695	baseball	baseball	0.4405	-79	-36	137	0.3004 mph	812	Eriq	0.7391
+5	825 m/(s^2)	0.4336	boxing	tennis, volleyball	0.2266	653	249	271	0.4057 mph	298	Sam	0.3634
+4	525 m/(s^2)	0.6973	soccer	volleyball, tennis	n/a	350	375	650	0.4519 mph	682	Tony	0.1418
+2	322 m/(s^2)	0.4874	football	track & field	0.6066	732	1077	388	-0.1395 mph	570	Chris	0.8177
+3	489 m/(s^2)	0.006	baseball	baseball	0.3826	-18	210	184	0.5396 mph	767	Michael	0.7545
+3	734 m/(s^2)	0.0244	baseball	baseball	0.3275	120	187	93	0.2371 mph	814	Andrew	0.8653
+3	744 m/(s^2)	0.231	baseball	baseball	0.2346	64	75	38	0.1427 mph	721	Eriq	0.7166
+4	620 m/(s^2)	0.6729	tennis	running	-0.0338	151	151	705	0.2897 mph	601	Tony	0.3182
+1	963 m/(s^2)	0.7442	volleyball	football	0.5243	325	642	967	0.6426 mph	1088	Lise	0.5569
+3	788 m/(s^2)	0.1084	baseball	baseball	0.3432	147	-8	305	0.1212 mph	824	Eriq	0.7162
+1	801 m/(s^2)	0.9082	volleyball	football	0.4172	-34	477	966	0.6768 mph	833	Lise	0.8628
+0	-33 m/(s^2)	0.2145	ice hockey	tennis	0.84	581	717	891	1.0915 mph	247	Vani	-0.0871
+5	961 m/(s^2)	0.4828	motor sports	ice hockey, soccer	0.1622		266	432	0.4656 mph	430	Inan	0.3629
+2	387 m/(s^2)	0.224	football	basketball	0.5989	656	1037	788	0.2592 mph	349	Reilly	1.0107
+1	809 m/(s^2)	0.6772	volleyball	badminton	0.5711	279	306	1137	0.7392 mph	839	Lise	0.7417
+4	850 m/(s^2)	0.7349	tennis	running	0.0701	213	258	743	0.3687 mph	602	Chris	0.2436
+3	655 m/(s^2)	0.005	BASEBALL	baseball	0.4504	135	26	322	0.2414 mph	899	Andrew	0.7407
+5	789 m/(s^2)	0.4535	tennis	boxing, ice hockey	0.2561	619	85	349	0.683 mph	431	Fabrice	0.5651
+1	799 m/(s^2)	0.6915	volleyball	football	0.4741	249	648	862	0.9679 mph	1041	Lise	0.7293
+4	484 m/(s^2)	0.6653	tennis	running	0.1636	231	377	609	0.4848 mph	561	Tony	0.241
+5	858 m/(s^2)	0.6289	boxing	ICE HOCKEY, BOXING	0.4041	532	120	372	0.3451 mph	169	Fabrice	0.3064
+1	712 m/(s^2)	0.8282	Volleyball	football	0.408	421	434	1033	0.5208 mph	855	Lise	0.5546
+5	1023 m/(s^2)	0.5721	motor sports	ice hockey, soccer	0.1112	598	107	218	0.3019 mph	394	Fabrice	0.2986
+1	615 m/(s^2)	0.8845	volleyball	football	None	429	653	960	0.9195 mph	686	Lise	0.7916
+0	222 m/(s^2)	0.4575	ice hockey	motor sports	1.1253	435	803	683	1.0549 mph	76	Sam	-0.1459
+4	498 m/(s^2)	0.7195	tennis	running	0.2699	381	255	832	0.4428 mph	387	Tony	0.2425
+0	122 m/(s^2)	0.1283	volleyball	TENNIS, MOTOR SPORTS	0.78	438	997	833	0.927 mph	239	Sam	0.1227
+6	66 m/(s^2)	0.9836	badminton	golf	0.6015	N/A	583	220	0.72 mph	204	Inan	0.3389
+2	456 m/(s^2)	0.2956	basketball	basketball	0.6986	NULL	876	599	-0.0937 mph	684	Reilly	1.0108
+4	501 m/(s^2)	0.8356	tennis	running	0.1434	186	278	772	0.1518 mph	850	Tony	-0.0457
+0	81 m/(s^2)	0.3195	ice hockey	tennis	0.9906	472	532	574	0.9725 mph	117	Vani	-0.1787
+6	87 m/(s^2)	1.1345	track & field	golf	0.9297	653	596	63	0.4367 mph	-74	Inan	0.4272
+4	344 m/(s^2)	0.8066	soccer	running	0.1622	23	232	675	0.3068 mph	647	Tony	0.1002
+2	182 m/(s^2)	0.1452	football	track & field	0.7283	723	1073	679	0.2312 mph	224	Reilly	1.0982
+1	725 m/(s^2)	0.901	volleyball	badminton	0.4889	491	382	1032	0.8236 mph	978	Lise	0.6482
+6	-85 m/(s^2)	0.7632	badminton	GOLF	0.7914	1033	633	328	0.6105 mph	-158	Inan	0.3169
+3	553 m/(s^2)	-0.0252	baseball	baseball	0.3232	-74	-32	401	0.4024 mph	809	Eriq	0.7888
+2	500 m/(s^2)	0.3134	basketball	track & field	0.8578	776	1030	881	0.1691 mph	494	Reilly	0.8556
+6	125 m/(s^2)	0.8941	volleyball	golf	1.0233	978	733	93	0.4401 mph	268	Inan	0.2143
+4	443 m/(s^2)	0.7228	soccer	running	0.1275	399	236	770	0.0773 mph	658	Tony	0.228
+5	634 m/(s^2)	0.488	motor sports	Soccer	0.1016	698	64	400	0.3181 mph	505	Fabrice	0.6102
+1	657 m/(s^2)	0.6896	volleyball	badminton	0.5263	41	552	850	1.0299 mph	796	Lise	0.5601
+6	-241 m/(s^2)	1.1356	track & field	golf	0.7613	982	647	219	0.6227 mph	-39	Inan	0.5514
+3	804 m/(s^2)	0.2932	baseball	baseball	0.4639	231	25	322	0.1299 mph	867	Andrew	0.8902
+1	881 m/(s^2)	0.7961	volleyball	badminton	0.6246	611	456	798	0.7802 mph	886	lISE	0.6072
+0	110 m/(s^2)	0.3273	ice hockey	motor sports	0.9334	-48	945	952	0.8346 mph	139	Vani	-0.0378
+4	500 m/(s^2)	0.7062	soccer	running	0.1093	327	357	706	0.3731 mph	599	Tony	0.0161
+6	187 m/(s^2)	0.8956	golf	golf	0.8512	958	745	-24	0.5503 mph	-248	Inan	0.4531
+1	964 m/(s^2)	0.7729	VOLLEYBALL	badminton	0.6275	363	517	815	0.7471 mph	792	Lise	0.6111
+4	542 m/(s^2)	0.6411	tennis	running	0.2497	298	303	841	0.3826 mph	739	Tony	0.237
+2	191 m/(s^2)	0.4917	basketball	track & field	0.5719	692	974	499	-0.016 mph	543	Reilly	1.0018
+0	302 m/(s^2)	0.1425	ice hockey	tennis	0.9355	378	832	992	1.0118 mph	408	Vani	-0.0228
+6	3 m/(s^2)	1.068	track & field	golf	0.7973	780	641	-71	0.5531 mph	-95	Inan	0.4614
+1	724 m/(s^2)	0.6696	volleyball	football	0.4728	340	322	1123	1.0139 mph	1093	Tony	0.6216
+6	-139 m/(s^2)	0.8908	running	golf	0.6543	971	535	14	0.5787 mph	58	Inan	0.5871
+0	140 m/(s^2)	0.2287	ice hockey	tennis, volleyball	1.0396	648	833	743	1.0245 mph	157	Vani	0.1678
+3	811 m/(s^2)	0.1118	baseball	baseball	0.5067	115	-51	265	0.2043 mph	501	Eriq	0.7857
+0	184 m/(s^2)	0.3441	ice hockey	motor sports, volleyball	0.7535	600	835	642	0.8839 mph	117	Vani	-0.0531
+4	592 m/(s^2)	0.6281	soccer	running	-0.1967	248	226	749	0.219 mph	508	Tony	0.2132
+6	135 m/(s^2)	1.0294	n/a	GOLF	0.7794	855	749	38	0.4061 mph	36	Inan	0.4451
+1	749 m/(s^2)	0.8714	volleyball	football	0.498	140	555	1034	0.9364 mph	819	Lise	0.5237
+3	782 m/(s^2)	0.1364	baseball	baseball	0.448	-164	-172	489	0.3261 mph	757	Michael	0.8339
+5	951 m/(s^2)	0.3602	motor sports	soccer, boxing	0.4266	706	247	348	0.3821 mph	430	Fabrice	0.4116
+3	649 m/(s^2)	-0.2219	baseball	baseball	0.4232	186	104	580	0.3147 mph	624	Eriq	0.7962
+0	75 m/(s^2)	0.2773	ice hockey	volleyball	0.9435	693	916	850	1.2097 mph	220	Vani	-0.0815
+3	782 m/(s^2)	0.1039	baseball	baseball	0.5317	-117	10	268	0.2616 mph	865	Eriq	0.7699
+1	869 m/(s^2)	0.6489	volleyball	football	0.4795	129	619	1044	0.8273 mph	919	Lise	0.8476
+2	186 m/(s^2)	0.4148	basketball	track & field	0.4257	608	1063	581	0.2522 mph	531	Chris	0.5911
+3	795 m/(s^2)	0.1115	baseball	baseball	N/A	-127	101	203	0.2584 mph	811	Eriq	0.9703
+4	612 m/(s^2)	0.6277	tennis	running	0.3143	-101	352	843	0.3822 mph	627	Tony	0.1129
+3	852 m/(s^2)	0.1681	baseball	baseball	0.4631	-11	130	199	0.4676 mph	775	Eriq	0.8145
+5	776 m/(s^2)	0.4924	BOXING	ice hockey, boxing	0.2619	955	457	274	0.3899 mph	314	Fabrice	0.4473
+5	686 m/(s^2)	0.6497	motor sports	ice hockey, boxing	0.1953	582	415	504	0.6306 mph	398	Fabrice	0.2008
+3	791 m/(s^2)	-0.0687	baseball	baseball	0.3586	18	60	155	0.247 mph	NULL	Michael	0.7335
+3	554 m/(s^2)	0.0303	baseball	baseball	0.6328	-37	162	356	0.2529 mph	744	Andrew	0.6535
+0	224 m/(s^2)	0.3803	ice hockey	tennis	1.1114	523	None	898	0.6122 mph	257	Vani	0.141
+2	267 m/(s^2)	0.4826	basketball	NULL	0.5369	795	1048	696	-0.0405 mph	372	Chris	0.8517
+3	856 m/(s^2)	-0.132	baseball	baseball	0.5154	85	57	281	0.2319 mph	938	Michael	0.977
+6	-7 m/(s^2)	0.8072	track & field	golf	0.5501	868	607	274	0.5879 mph	-119	Inan	0.2899
+4	653 m/(s^2)	0.7906	soccer	running	0.2292	203	230	582	0.2321 mph	578	Tony	0.2965
+3	580 m/(s^2)	0.2961	baseball	baseball	0.4292	43	-7	246	0.4157 mph	732	Reilly	0.9995
+6	282 m/(s^2)	1.1229	track & field	golf	0.976	1030	648	45	0.442 mph	-49	Inan	0.4801
+5	848 m/(s^2)	0.5171	motor sports	?	0.2601	622	208	298	0.6868 mph	452	Fabrice	0.4006
+1	870 m/(s^2)	0.8014	football	football	0.7641	367	447	977	0.8949 mph	839	Chris	0.7715
+0	419 m/(s^2)	0.0954	ice hockey	motor sports, volleyball	1.1737	272	813	742	0.8727 mph	209	Vani	0.002
+0	62 m/(s^2)	0.3266	ice hockey	tennis	1.1988	579	932	675	1.0855 mph	168	Vani	0.15
+2	295 m/(s^2)	0.1457	BASKETBALL	track & field	0.5858	783	917	773	0.1059 mph	632	Reilly	1.0834
+3	669 m/(s^2)	0.1438	baseball	baseball	0.4098	-305	11	468	0.1145 mph	573	Andrew	0.9107
+5	686 m/(s^2)	0.5325	motor sports	running	0.3763	322	280	129	0.3595 mph	643	Fabrice	0.3791
+6	13 m/(s^2)	0.9739	golf	golf	0.5899	978	797	277	0.6417 mph	117	Sam	0.6993
+1	875 m/(s^2)	0.8574	volleyball	soccer, ice hockey	0.6546	-10	506	1037	0.8892 mph	587	Lise	0.4675
+2	154 m/(s^2)	0.3515	football	track & field	0.5015	498	918	528	0.2553 mph	360	Chris	0.7198
+4	583 m/(s^2)	0.712	tennis	running	-0.0773	183	380	911	0.4053 mph	658	Tony	0.1554
+3	609 m/(s^2)	-0.003	baseball	baseball	0.406	48	-34	453	0.2261 mph	829	Andrew	0.6504
+5	581 m/(s^2)	0.4102	boxing	ice hockey	0.3506	803	241	449	0.4315 mph	366	Fabrice	0.5483
+0	270 m/(s^2)	0.0755	ice hockey	volleyball	0.9374	359	606	907	1.0654 mph	187	Inan	0.0491
+6	178 m/(s^2)	0.7216	track & field	golf	0.8541	1130	767	142	0.6153 mph	-87	Inan	0.6452
+2	281 m/(s^2)	0.4093	basketball	track & field	0.6096	819	853	821	-0.0237 mph	524	Tony	1.1071
+5	781 m/(s^2)	0.5962	motor sports	boxing, ice hockey	0.08	423	83	228	0.4658 mph	504	Fabrice	0.5093
+3	770 m/(s^2)	-0.0655	baseball	baseball	0.503	68	20	247	0.3897 mph	953	Eriq	0.6625
+4	431 m/(s^2)	0.5745	boxing	running	-0.0524	213	295	639	0.2999 mph	760	TONY	0.224
+1	1064 m/(s^2)	0.8413	volleyball	BADMINTON	0.57	324	550	1181	0.8927 mph	1024	Lise	0.443
+2	132 m/(s^2)	0.2802	basketball	baseball	0.4103	633	867	640	0.0085 mph	498	Lise	1.0312
+3	867 m/(s^2)	-0.0501	baseball	baseball	0.3865	-154	175	52	0.3386 mph	864	Michael	0.7118
+2	527 m/(s^2)	0.4908	basketball	track & field	0.5064	980	1018	346	0.0261 mph	154	Reilly	0.8468
+1	1070 m/(s^2)	0.602	volleyball	football	0.6113	241	486	974	0.8436 mph	868	lISE	0.6594
+3	837 m/(s^2)	0.2272	baseball	baseball	0.2579	83	197	48	0.2876 mph	722	aNDREW	0.8437
+4	694 m/(s^2)	0.7071	soccer	running	0.0602	98	294	687	0.2446 mph	604	Tony	0.2009
+6	171 m/(s^2)	0.9397	track & field	golf	0.5855	1154	680	134	0.3446 mph	100	Inan	0.4515
+1	855 m/(s^2)	0.6877	volleyball	badminton	0.5002	245	430	821	0.8107 mph	815	Lise	0.7055
+6	10 m/(s^2)	0.8245	badminton	golf	1.1602	968	525	47	0.8987 mph	-68	Inan	0.3489
+1	880 m/(s^2)	0.8357	volleyball	badminton	0.5077	500	627	1146	0.8605 mph	934	Lise	0.6575
+1	974 m/(s^2)	0.5493	volleyball	badminton	0.6552	252	464	798	0.7832 mph	805	Lise	0.6066
+1	1020 m/(s^2)	0.8575	volleyball	badminton	0.5194	251	442	1048	0.9937 mph	1029	Lise	0.6374
+1	841 m/(s^2)	0.7937	volleyball	football	0.5554	310	616	976	0.8412 mph	1125	Lise	0.832
+2	541 m/(s^2)	0.4855	basketball	track & field	0.3129	1020	990	386	0.0518 mph	488	Reilly	1.0339
+5	875 m/(s^2)	0.5774	boxing	running	0.1151	618	406	256	0.5425 mph	193	Fabrice	0.5889
+5	812 m/(s^2)	0.4666	boxing	soccer	0.1993	622	215	336	0.3444 mph	111	Fabrice	0.5793
+5	890 m/(s^2)	0.3823	boxing	ice hockey, boxing	0.1701	742	194	311	0.5984 mph	379	Fabrice	0.4131
+6	18 m/(s^2)	0.8534	track & field	golf	0.8863	938	628	-66	0.7419 mph	90	Inan	0.6565
+4	611 m/(s^2)	0.6197	volleyball	running	0.1652	219	459	909	0.0575 mph	585	Tony	0.3295
+5	804 m/(s^2)	0.5515	motor sports	ice hockey, soccer	-0.0791	541	242	365	0.4087 mph	664	Fabrice	0.4301
+4	732 m/(s^2)	0.5747	tennis	running	0.111	155	444	809	0.1709 mph	834	Tony	0.1027
+1	885 m/(s^2)	0.8429	volleyball	football	0.5208	617	532	948	0.7812 mph	792	Lise	0.6538
+4	334 m/(s^2)	0.6691	tennis	running	0.1724	85	363	697	0.3248 mph	575	Tony	0.4675
+1	1158 m/(s^2)	0.8598	volleyball	baseball	0.3864	-66	578	1126	0.9223 mph	489	Lise	0.6841
+6	122 m/(s^2)	1.0145	golf	GOLF	0.6161	1199	558	231	0.6502 mph	-105	Inan	0.3114
+3	719 m/(s^2)	0.0744	baseball	Baseball	0.3597	91	286	320	0.0409 mph	?	Andrew	0.9738
+4	464 m/(s^2)	0.5228	soccer	running	0.0414	187	221	694	0.2611 mph	658	Tony	0.1083
+4	571 m/(s^2)	0.6647	tennis	running	0.1345	308	420	618	0.2174 mph	606	Tony	0.2027
+2	318 m/(s^2)	0.6009	basketball	track & field	0.7329	694	950	557	-0.0323 mph	489	Reilly	1.0984
+2	346 m/(s^2)	0.3464	football	track & field	0.8424	725	906	701	-0.0258 mph	476	Reilly	0.8976
+5	858 m/(s^2)	0.656	boxing	ice hockey, soccer	0.1205	686	325	303	0.4456 mph	354	Fabrice	0.5144
+2	434 m/(s^2)	0.4324	football	track & field	0.7936	763	1128	509	0.0559 mph	483	Chris	1.0846
+0	247 m/(s^2)	0.2161	ice hockey	volleyball, tennis	1.0284	537	938	851	0.9545 mph	-12	Vani	0.187
+1	750 m/(s^2)	0.8784	volleyball	football	0.3839	414	479	1110	0.8128 mph	999	Lise	0.5439
+0	-27 m/(s^2)	0.292	ice hockey	TENNIS	0.9923	391	766	796	1.1502 mph	204	Sam	-0.0053
+6	-44 m/(s^2)	0.969	badminton	golf	0.8121	826	564	132	0.5329 mph	14	Inan	0.26
+5	858 m/(s^2)	0.2218	boxing	boxing	0.3501	550	161	-3	0.4665 mph	460	fABRICE	0.2964
+1	953 m/(s^2)	0.9453	volleyball	badminton	0.5964	171	439	1014	0.7837 mph	799	Lise	0.7147
+1	832 m/(s^2)	0.8787	volleyball	badminton	0.4291	-93	545	867	0.6033 mph	849	Lise	0.7149
+1	984 m/(s^2)	0.8401	volleyball	badminton	0.3238	287	608	879	0.7828 mph	1054	Lise	0.6478
+3	532 m/(s^2)	-0.0864	baseball	ice hockey, soccer	0.376	83	186	202	0.535 mph	598	Andrew	0.9357
+5	756 m/(s^2)	0.6721	motor sports	soccer, boxing	0.0738	None	382	505	0.7569 mph	393	Fabrice	0.164
+6	-27 m/(s^2)	0.9316	golf	golf	0.9175	1375	677	25	0.6278 mph	79	Inan	0.3935
+5	694 m/(s^2)	0.6307	motor sports	soccer	0.1515	658	483	409	0.6289 mph	475	Fabrice	0.3454
+5	965 m/(s^2)	0.6036	boxing	None	0.1646	909	251	401	0.5118 mph	350	Fabrice	0.4005
+4	574 m/(s^2)	0.5087	tennis	running	0.0748	63	282	724	0.0223 mph	562	Tony	0.1692
+5	1173 m/(s^2)	0.7031	boxing	soccer	0.2716	760	333	454	0.7272 mph	363	Fabrice	0.4024
+0	229 m/(s^2)	0.3181	ice hockey	volleyball	0.938	419	704	680	0.9585 mph	196	Vani	0.2351
+1	648 m/(s^2)	0.7239	volleyball	football	0.4229	268	493	979	0.6964 mph	813	Lise	0.6226
+4	610 m/(s^2)	0.7245	tennis	RUNNING	0.0711	63	478	823	0.2863 mph	821	Tony	0.1843
+3	980 m/(s^2)	-0.0334	baseball	baseball	0.6636	23	61	582	0.0594 mph	755	Eriq	0.7637
+0	157 m/(s^2)	0.2321	Ice Hockey	tennis, motor sports	1.1907	495	799	928	0.912 mph	256	Sam	0.0971
+0	187 m/(s^2)	0.1619	ice hockey	boxing	1.0765	627	787	928	1.0284 mph	229	Sam	0.0022
+6	-4 m/(s^2)	0.9351	golf	golf	0.8857	800	690	138	0.5443 mph	61	Inan	0.3942
+6	27 m/(s^2)	0.914	golf	golf	0.7285	1071	489	33	0.6566 mph	52	Fabrice	0.4249
+4	574 m/(s^2)	0.8956	tennis	running	0.2243	19	305	797	0.2677 mph	493	Michael	0.3392
+4	487 m/(s^2)	0.75	tennis		0.059	444	332	532	0.0356 mph	692	Tony	0.0625
+3	701 m/(s^2)	0.1633	baseball	baseball	0.5208	150	-130	556	0.393 mph	547	Michael	0.733
+5	911 m/(s^2)	0.4075	boxing	football	0.1326	739	319	364	0.6408 mph	463	Fabrice	0.3059
+1	806 m/(s^2)	0.704	volleyball	football	0.6754	247	342	939	0.8828 mph	991	Lise	0.3769
+4	417 m/(s^2)	0.7956	soccer	golf	0.162	-8	425	788	0.2704 mph	803	Tony	0.103
+4	636 m/(s^2)	0.8127	soccer	running	0.1087	290	348	585	0.3595 mph	525	Tony	0.0475
+0	374 m/(s^2)	0.2079	ice hockey	badminton	0.9702	376	704	846	0.892 mph	424	Vani	-0.1048
+4	518 m/(s^2)	0.7717	tennis	running	0.1622	308	232	796	0.4051 mph	887	Tony	0.4556
+4	571 m/(s^2)	0.7828	soccer	running	0.2782	132	308	722	0.3774 mph	769	Tony	0.1974
+0	151 m/(s^2)	0.4533	ice hockey	tennis	1.0636	706	826	822	0.809 mph	210	Sam	0.0797
+2	347 m/(s^2)	0.1672	basketball	track & field	0.5357	808	896	498	0.0172 mph	494	Chris	0.9765
+5	889 m/(s^2)	0.5733	motor sports	soccer	0.3536	652	N/A	508	0.4939 mph	316	Tony	0.2018
+4	495 m/(s^2)	0.4911	tennis	running	0.227	-55	321	882	0.3616 mph	412	Tony	0.1748
+1	1006 m/(s^2)	0.8099	volleyball	football	0.4842	251	625	910	1.1296 mph	864	Lise	0.6745
+6	103 m/(s^2)	0.8739	golf	golf	0.7812	898	646	280	N/A	-210	Inan	0.5802
+1	876 m/(s^2)	0.6801	track & field	football	0.4652	235	672	990	0.7537 mph	606	Lise	0.676
+1	942 m/(s^2)	0.7382	volleyball	football	0.789	163	627	1026	0.735 mph	825	Lise	0.7385
+4	484 m/(s^2)	0.6383	tennis	running	-0.0669	635	253	652	0.3969 mph	727	Tony	0.0902
+0	264 m/(s^2)	0.2532	ice hockey	motor sports, volleyball	1.0505	498	609	562	1.0597 mph	146	Vani	0.0509
+2	362 m/(s^2)	0.5418	basketball	track & field	0.4645	995	1035	625	-0.0078 mph	714	Chris	0.7997
+6	96 m/(s^2)	1.0901	badminton	golf	0.7364	763	738	118	0.6861 mph	-31	Inan	0.493
+1	674 m/(s^2)	0.8184	volleyball	badminton	0.1398	347	595	720	0.7779 mph	660	Lise	0.697
+1	681 m/(s^2)	0.7768	volleyball	badminton	0.4708	559	442	1110	0.8516 mph	683	Lise	0.5386
+5	781 m/(s^2)	0.6548	motor sports	boxing, ice hockey	0.3714	617	194	357	0.46 mph	445	Fabrice	0.4826
+5	833 m/(s^2)	0.4298	boxing	soccer, ice hockey	0.1879	880	227	470	0.5663 mph	424	Fabrice	0.15
+2	215 m/(s^2)	0.4014	basketball	track & field	0.8162	907	1055	382	0.1522 mph	701	Chris	0.9795
+6	202 m/(s^2)	0.9148	golf	golf	0.7235	858	769	242	0.6835 mph	-7	Inan	0.4358
+4	373 m/(s^2)	0.4247	TENNIS	football	0.0406	194	268	511	0.2681 mph	624	Tony	0.2602
+2	491 m/(s^2)	0.7135	Basketball	basketball	0.7241	854	977	465	-0.0634 mph	646	Reilly	0.9816
+4	702 m/(s^2)	0.5239	soccer	Running	-0.0325	278	438	783	0.4363 mph	766	Lise	0.2626
+3	751 m/(s^2)	0.2891	baseball	baseball	0.3495	41	54	222	0.3442 mph	836	Michael	0.5085
+1	974 m/(s^2)	0.7128	volleyball	running	0.4455	366	520	1020	0.7747 mph	756	Lise	0.7008
+5	815 m/(s^2)	0.6536	motor sports	ice hockey, boxing	0.0946	731	238	452	0.4896 mph	333	Fabrice	0.5567
+1	964 m/(s^2)	0.5284	volleyball	football	0.2775	264	492	932	0.6422 mph	893	Lise	0.6678
+2	243 m/(s^2)	0.6916	football	track & field	0.6178	951	709	468	0.0989 mph	576	Chris	0.9464
+1	808 m/(s^2)	0.7133	volleyball	badminton	0.5207	71	581	787	0.6854 mph	807	Lise	0.5397
+4	602 m/(s^2)	0.3744	tennis	running	0.0563	408	294	782	0.1994 mph	547	Tony	?
+6	222 m/(s^2)	1.1197	badminton	golf	0.6225	889	847	98	0.7852 mph	-47	Inan	0.4437
+0	59 m/(s^2)	0.2615	ice hockey	volleyball	0.852	328	870	954	0.9352 mph	100	Sam	-0.1111
+4	313 m/(s^2)	0.7256	tennis	running	0.2415	485	258	605	0.3802 mph	502	Lise	0.0302
+2	145 m/(s^2)	0.4754	basketball	basketball	0.6436	753	925	541	0.0208 mph	410	Reilly	0.8514
+3	969 m/(s^2)	0.0137	baseball	baseball	0.3457	2	185	321	0.1036 mph	673	Eriq	0.9323
+2	341 m/(s^2)	0.4439	basketball	track & field	0.4987	1070	743	576	0.2043 mph	602	Reilly	0.9507
+2	462 m/(s^2)	0.276	football	track & field	0.6254	916	857	603	0.0188 mph	498	Reilly	0.7455
+4	779 m/(s^2)	0.6836	soccer	running	0.0748	240	338	723	0.412 mph	473	Tony	0.2465
+3	760 m/(s^2)	0.0493	baseball	baseball	0.4792	22	91	323	0.2596 mph	654	Tony	0.6022
+1	886 m/(s^2)	0.8123	volleyball	football	0.7078	119	597	819	0.7655 mph	592	Lise	0.499
+4	618 m/(s^2)	0.6083	tennis	running	-0.0223	45	287	690	0.2689 mph	489	Tony	0.1015
+2	160 m/(s^2)	0.3542	FOOTBALL	basketball	0.6497	781	1015	480	-0.1399 mph	506	Chris	0.942
+1	531 m/(s^2)	0.7257	volleyball	badminton	0.3244	252	398	None	0.7589 mph	846	Lise	0.7311
+2	383 m/(s^2)	0.3477	basketball	running	0.5166	896	842	635	0.2423 mph	535	Reilly	0.9239
+0	-24 m/(s^2)	0.1948	ice hockey	volleyball, motor sports	1.1109	388	715	824	0.9523 mph	304	Sam	-0.0367
+1	880 m/(s^2)	0.8461	volleyball	badminton	0.2523	120	453	969	0.7395 mph	874	Fabrice	0.6979
+2	126 m/(s^2)	0.3494	football	track & field	0.4016	991	927	511	0.0546 mph	295	Reilly	0.7864
+3	701 m/(s^2)	0.0467	BASEBALL	baseball	0.3978	-187	8	190	0.454 mph	750	Eriq	0.6716
+6	-28 m/(s^2)	0.8158	running	golf	0.7908	1232	676	240	0.5843 mph	46	Inan	0.4637
+4	625 m/(s^2)	0.6515	soccer	running	-0.0819	432	486	801	0.1876 mph	759	Inan	0.0802
+6	64 m/(s^2)	0.7806	golf	golf	0.7428	1090	666	None	0.4535 mph	-215	Inan	0.4854
+5	727 m/(s^2)	0.4891	boxing	boxing	0.3371	680	272	242	0.5744 mph	383	Fabrice	0.4266
+4	516 m/(s^2)	0.7379	tennis	running	0.115	386	N/A	638	0.1281 mph	449	Tony	0.0369
+6	-44 m/(s^2)	0.962	golf	golf	0.8362	845	569	190	0.6011 mph	-28	Inan	0.2
+4	577 m/(s^2)	0.6027	soccer	running	0.2299	214	156	626	0.2663 mph	660	Tony	0.3344
+2	13 m/(s^2)	0.1708	basketball	track & field	0.579	869	969	512	-0.2228 mph	520	Chris	0.8766
+6	36 m/(s^2)	0.835	running	golf	0.8125	919	695	269	0.4835 mph	-39	Inan	
+6	59 m/(s^2)	0.9679	track & field	golf	0.7874	965	667	-50	0.6581 mph	212	Inan	0.3967
+6	20 m/(s^2)	0.9247	badminton	golf	0.8029	981	758	-15	0.7782 mph	63	Inan	0.4503
+3	636 m/(s^2)	0.0949	baseball	baseball	0.4231	-203	42	463	0.1977 mph	799	Lise	0.6105
+5	948 m/(s^2)	0.5532	boxing	soccer	0.3079	709	201	460	0.467 mph	413	Fabrice	0.5244
+4	823 m/(s^2)	0.9665	soccer	running	-0.0541	138	358	601	0.1022 mph	395	Tony	0.067
+0	110 m/(s^2)	0.2086	ice hockey	motor sports, tennis	0.9526	266	845	720	0.9837 mph	510	Sam	-0.0307
+1	906 m/(s^2)	0.7694	volleyball	football	0.5897	50	415	N/A	0.7993 mph	973	Lise	0.3712
+1	920 m/(s^2)	0.6366	volleyball	baseball	0.5437	270	355	1056	0.7265 mph	822	Lise	0.5739
+0	198 m/(s^2)	0.1401	ice hockey	volleyball	0.7758	275	743	771	1.0762 mph	142	Vani	0.3196
+3	544 m/(s^2)	0.1468	Baseball	BASEBALL	0.4376	-75	-68	451	0.318 mph	776	Michael	0.5364
+5	896 m/(s^2)	0.6034	boxing	ice hockey	0.3178	619	80	426	0.4749 mph	406	Fabrice	0.5358
+2	382 m/(s^2)	0.273	football	TRACK & FIELD	0.7001	752	1007	660	0.1457 mph	507	Reilly	1.0607
+6	92 m/(s^2)	0.6814	badminton	golf	0.857	1134	721	148	0.3945 mph	46	Inan	0.5362
+1	861 m/(s^2)	0.6521	volleyball	football	0.4226	148	422	893	0.9954 mph	860	Lise	0.7003
+4	395 m/(s^2)	0.8765	tennis	running	-0.0393	372	498	578	0.0994 mph	633	Tony	0.3017
+4	537 m/(s^2)	0.8499	tennis	running	0.1071	214	543	836	0.1415 mph	330	Tony	0.1332
+5	994 m/(s^2)	0.6148	boxing	boxing, ice hockey	0.124	570	179	328	0.5809 mph	391	Fabrice	0.1567
+4	543 m/(s^2)	0.6249	tennis	running	-0.0157	366	488	694	0.1348 mph	557	Inan	0.0146
+6	208 m/(s^2)	0.7053	badminton	golf	0.5972	969	748	76	0.6485 mph	-20	Inan	0.3298
+4	493 m/(s^2)	0.8317	soccer	running	0.1489	317	466	369	0.2037 mph	376	Tony	0.1689
+2	486 m/(s^2)	0.3956	basketball	basketball	0.5542	850	1140	798	-0.0297 mph	N/A	Reilly	0.8708
+0	30 m/(s^2)	0.1496	ice hockey	boxing	1.0159	193	?	624	0.9563 mph	296	Vani	0.1234
+3	644 m/(s^2)	0.1272	baseball	baseball	0.3291	103	-51	228	0.4249 mph	897	Tony	0.8805
+0	91 m/(s^2)	0.4167	ice hockey	tennis	0.8613	454	1006	815	0.962 mph	461	Sam	0.0014
+4	508 m/(s^2)	0.5688	tennis	running	0.1208	78	374	511	0.2632 mph	833	Tony	0.2221
+0	176 m/(s^2)	0.2582	ice hockey	volleyball	0.7184	644	807	563	0.8874 mph	196	Vani	0.002
+1	866 m/(s^2)	0.8585	volleyball	badminton	0.5895	79	322	981	0.7594 mph	935	Lise	0.8335
+4	447 m/(s^2)	0.7807	motor sports	running	0.0195	360	559	907	0.3866 mph	530	Tony	0.313
+0	162 m/(s^2)	0.4741	ice hockey	volleyball, motor sports	1.1805	544	844	1143	0.7416 mph	314	Sam	NULL
+5	806 m/(s^2)	0.5633	NULL	boxing, ice hockey	0.2672	836	285	441	0.5872 mph	180	Fabrice	0.5026
+0	133 m/(s^2)	0.2848	ice hockey	motor sports, volleyball	1.0018	407	878	750	1.0474 mph	250	Vani	-0.0495
+0	47 m/(s^2)	0.1803	ice hockey	volleyball, motor sports	0.8278	560	931	955	1.1529 mph	53	Vani	-0.1331
+2	211 m/(s^2)	0.3796	football	track & field	0.4788	1031	967	555	-0.042 mph	559	Chris	1.226
+3	798 m/(s^2)	0.0488	baseball	running	0.2241	156	-71	228	0.3276 mph	765	Andrew	0.8528
+3	548 m/(s^2)	0.095	baseball	baseball	0.1719	-49	-76	190	0.1831 mph	989	Michael	0.8628
+2	408 m/(s^2)	0.6193	basketball	basketball	0.511	1049	939	693	-0.0569 mph	379	Vani	0.9115
+0	291 m/(s^2)	0.3645	ice hockey	tennis, volleyball	1.0516	452	813	1049	0.954 mph	304	Sam	0.153
+2	260 m/(s^2)	0.4339	basketball	basketball	0.5676	809	1089	910	-0.0125 mph	381	Chris	0.8515
+6	-84 m/(s^2)	1.0405	running	golf	0.7162	905	625	-102	0.6588 mph	-218	Inan	0.5237
+2	301 m/(s^2)	0.4889	football	baseball	0.6092	1037	987	284	0.1983 mph	499	Fabrice	0.8381
+0	249 m/(s^2)	0.2024	ice hockey	volleyball, motor sports	0.9832	253	1042	591	0.9591 mph	183	Vani	-0.249
+3	578 m/(s^2)	0.1402	baseball	baseball	0.3904	256	110	None	0.3827 mph	804	Eriq	0.6464
+0	100 m/(s^2)	0.0618	ice hockey	tennis	0.9726	495	903	932	0.9744 mph	54	Sam	-0.0684
+0	250 m/(s^2)	0.1734	ice hockey	volleyball	1.0314	144	886	870	0.8805 mph	264	Vani	0.0428
+1	935 m/(s^2)	0.882	volleyball	badminton	0.6939	237	361	880	0.6439 mph	1041	Lise	0.641
+2	114 m/(s^2)	0.3847	Football	basketball	0.5991	998	961	394	0.0745 mph	519	Reilly	1.1418
+5	722 m/(s^2)	0.5998	motor sports	ice hockey, boxing	-0.1344	654	218	439	0.4804 mph	574	Fabrice	0.6604
+4	575 m/(s^2)	0.7218	soccer	running	0.1295	173	312	858	0.0994 mph	639	Tony	0.1799
+4	315 m/(s^2)	0.6651	tennis	running	0.1121	304	357	n/a	0.3971 mph	601	Tony	0.2341
+0	-17 m/(s^2)	0.2542	ice hockey	tennis	0.7795	333	911	837	1.0014 mph	206	Vani	-0.101
+5	765 m/(s^2)	0.3863	boxing	ice hockey, boxing	0.0649	608	298	519	0.5358 mph	583	Fabrice	0.3657
+1	1015 m/(s^2)	0.8603	volleyball	badminton	0.8077	190	524	1283	0.8248 mph	844	Lise	0.7009
+1	1045 m/(s^2)	0.6534	volleyball	golf	0.6343	433	505	976	0.4876 mph	641	Lise	0.5317
+2	347 m/(s^2)	0.452	basketball	track & field	0.6674	851	772	467	0.0178 mph	573	Chris	1.1411
+3	644 m/(s^2)	-0.0019	baseball	baseball	0.3716	77	-136	135	0.2759 mph	815	Michael	0.6759
+1	999 m/(s^2)	0.6274	volleyball	badminton	0.5909	328	593	986	0.7517 mph	876	Lise	0.6414
+6	312 m/(s^2)	n/a	TRACK & FIELD	golf	0.8501	1075	672	191	0.6014 mph	n/a	Inan	0.2164
+5	936 m/(s^2)	0.4007	motor sports	boxing, soccer	0.1844	611	180	496	0.5176 mph	425	Fabrice	0.48
+0	467 m/(s^2)	0.2954	ice hockey	boxing, soccer	0.8974	587	745	1051	0.9494 mph	163	Sam	0.2146
+6	-104 m/(s^2)	0.9795	badminton	running	0.8091	1047	794	177	0.5719 mph	-87	Inan	0.3466
+2	361 m/(s^2)	0.2516	basketball	baseball	0.7036	873	880	602	-0.1143 mph	359	Chris	1.1802
+6	-83 m/(s^2)	0.7956	badminton	golf		832	543	260	0.658 mph	-78	Tony	0.3944
+4	504 m/(s^2)	0.6399	tennis	running	0.0171	383	199	789	0.4373 mph	518	Tony	0.2833
+4	590 m/(s^2)	0.6922	soccer	baseball	0.2801	379	261	827	0.3506 mph	724	Reilly	0.4097
+3	649 m/(s^2)	0.1016	baseball	baseball	0.3922	55	-27	409	0.3339 mph	1045	Eriq	0.7136
+3	696 m/(s^2)	0.1873	baseball	baseball	0.1421	330	-39	349	0.2794 mph	699	Andrew	0.8704
+5	861 m/(s^2)	0.4853	motor sports	ice hockey, boxing	0.0768	587	292	506	0.6036 mph	524	Fabrice	0.4145
+2	657 m/(s^2)	0.4706	football	track & field	0.431	953	879	396	-0.0491 mph	370	Chris	0.8886
+6	36 m/(s^2)	0.7759	golf	golf	0.8538	1226	863	15	0.5169 mph	6	Inan	0.6699
+6	-109 m/(s^2)	1.0659	golf	golf	0.8463	974	626	11	0.5363 mph	152	Inan	0.4932
+5	978 m/(s^2)	0.3602	boxing	boxing, soccer	0.2477	556	281	554	0.4315 mph	381	Fabrice	0.5043
+5	1020 m/(s^2)	0.6221	boxing	boxing	0.2347	736	182	215	0.3756 mph	288	Fabrice	0.3117
+3	621 m/(s^2)	-0.1497	baseball	baseball	0.5905	122	202	144	0.3399 mph	843	Michael	0.7425
+5	875 m/(s^2)	0.3729	motor sports	soccer, ice hockey	0.1446	606	146	158	0.3806 mph	471	Fabrice	0.5002
+3	786 m/(s^2)	0.3257	baseball	baseball	0.3318	-215	102	314	0.3692 mph	736	Eriq	0.83
+1	925 m/(s^2)	0.6551	volleyball	football	0.5608	316	405	869	0.8629 mph	1053	Lise	0.9373
+4	681 m/(s^2)	0.7719	tennis	running	0.1939	389	374	832	0.2941 mph	None	Tony	0.1503
+3	462 m/(s^2)	0.1294	baseball	baseball	0.4691	16	-20	281	0.1823 mph	731	Eriq	0.8499
+6	64 m/(s^2)	0.8955	golf	golf	0.724	875	796	59	0.7882 mph	-104	Inan	0.5035
+4	385 m/(s^2)	0.6606	soccer	running	0.1808	288	195	715	0.3953 mph	446	Tony	0.3737
+4	535 m/(s^2)	0.4913	soccer	volleyball, motor sports	0.09	301	290	436	0.2399 mph	647	Tony	0.4208
+0	162 m/(s^2)	-0.0009	ice hockey	tennis	1.1164	570	766	834	1.0173 mph	187	Sam	-0.1908
+2	235 m/(s^2)	0.3653	basketball	baseball	0.7984	479	907	585	0.0816 mph	503	Chris	0.9712
+6	25 m/(s^2)	0.8484	golf	golf	0.8169	1017	740	116	0.4641 mph	165	Inan	0.658
+3	874 m/(s^2)	-0.11	baseball	baseball	0.2125	94	223	281	0.5104 mph	826	Michael	0.5531
+0	250 m/(s^2)	0.346	ice hockey	tennis, motor sports	0.9874	481	836	982	0.9372 mph	34	Vani	0.0178
+4	451 m/(s^2)	0.4505	tennis	running	0.1088	387	348	606	0.4046 mph	615	Tony	0.2304
+5	837 m/(s^2)	0.5298	boxing	soccer	0.0276	622	216	445	0.2964 mph	352	Fabrice	0.409
+6	86 m/(s^2)	0.7934	golf	golf	0.7687	1134	n/a	-196	0.5699 mph	316	Inan	
+1	686 m/(s^2)	0.7009	volleyball	football	0.605	120	526	933	0.7713 mph	773	Lise	0.5223
+6	84 m/(s^2)	0.8298	golf	golf	0.7586	1168	702	-48	0.5549 mph	96	Inan	0.199
+0	250 m/(s^2)	0.2168	ice hockey	volleyball, tennis	1.1139	403	819	956	1.1803 mph	328	Vani	-0.3072
+3	451 m/(s^2)	0.0208	baseball	baseball	0.386	60	-95	460	0.3422 mph	631	Inan	0.7393
+1	846 m/(s^2)	0.696	volleyball	badminton	0.4753	323	812	1103	0.7748 mph	887	Lise	0.6697
+3	761 m/(s^2)	0.1702	TENNIS	baseball	0.3484	-92	306	300	0.162 mph	711	Eriq	0.6
+4	637 m/(s^2)	0.7202	soccer	running	0.2257	87	377	606	0.2996 mph	723	Tony	0.0274
+2	406 m/(s^2)	0.2961	football	basketball	0.5733	508	1034	505	-0.0757 mph	?	Reilly	1.0422
+5	947 m/(s^2)		ice hockey	boxing	0.4266	806	279	81	0.517 mph	321	Fabrice	0.3332
+0	332 m/(s^2)	0.1295	ice hockey	tennis	0.9541	422	794	813	1.1369 mph	385	Sam	-0.0007
+5	736 m/(s^2)	0.4636	motor sports	soccer	0.3028	775	229	172	0.4564 mph	561	Fabrice	0.4769
+1	717 m/(s^2)	0.6319	volleyball	football	0.497	308	614	802	0.8701 mph	815	vANI	0.629
+4	595 m/(s^2)	0.6037	tennis	running	0.1723	423	440	670	0.2249 mph	636	Tony	0.0915
+3	819 m/(s^2)	0.1133	baseball	baseball	0.1238	345	120	-6	0.4536 mph	895	Eriq	0.4957
+3	704 m/(s^2)	0.078	baseball	baseball	0.4137	80	35	270	0.3561 mph	619	Andrew	0.7361
+2	481 m/(s^2)	0.3039	basketball	track & field	0.6915	678	1045	852	0.1766 mph	327	Chris	0.7851
+1	672 m/(s^2)	0.5179	volleyball	football	0.4903	266	627	954	0.8411 mph	983	Lise	0.7679
+1	859 m/(s^2)	0.8894	volleyball	football	0.8329	454	498	1025	0.8998 mph	1047	Lise	NULL
+5	946 m/(s^2)	0.456	motor sports	Boxing, Ice Hockey	0.2663	686	18	362	0.4053 mph	356	Fabrice	0.3276
+3	751 m/(s^2)	0.2325	baseball	baseball	0.6117	130	6	84	0.3724 mph	775	Michael	0.7211
+0	-84 m/(s^2)	0.4237	ice hockey	tennis, volleyball	0.9834	591	812	833	0.9849 mph	234	Sam	-0.0358
+6	122 m/(s^2)	0.9437	badminton	golf	0.8876	1076	782	66	0.6318 mph	-91	Inan	0.6779
+3	687 m/(s^2)	0.1608	baseball	badminton	0.662	251	27	289	0.3094 mph	784	Tony	0.6656
+1	789 m/(s^2)	0.6797	volleyball	badminton	0.5767	163	451	1060	0.6859 mph	727	Eriq	0.5954
+2	240 m/(s^2)	0.3139	football	track & field	0.6577	794	1015	628	0.073 mph	597	Chris	0.7759
+5	943 m/(s^2)	0.5239	boxing	soccer	0.2517	730	362	352	0.6342 mph	427	Fabrice	0.4902
+5	841 m/(s^2)	0.7379	baseball	soccer	0.4329	884	311	473	0.4231 mph	314	Fabrice	0.4402
+4	563 m/(s^2)	0.7548	tennis	running	0.0322	282	563	484	0.2905 mph	838	Tony	0.0724
+6	193 m/(s^2)	0.9609	track & field	golf	0.8238	975	633		0.4488 mph	16	Inan	0.3945
+5	678 m/(s^2)	0.4022	boxing	soccer	0.1708	806	274	135	0.3987 mph	405	Fabrice	0.6032
+3	985 m/(s^2)	0.0747	baseball	baseball	0.4714	268	97	334	0.3589 mph	694	Michael	0.9584
+2	355 m/(s^2)	0.5605	football	basketball	0.7498	982	884	537	-0.0221 mph	376	Reilly	0.8933
+3	684 m/(s^2)	0.0589	baseball	baseball	0.4185	182	-21	173	0.3951 mph	1072	Eriq	0.7973
+5	896 m/(s^2)	0.5249	motor sports	boxing	0.1072	781	221	136	0.4777 mph	605	Fabrice	0.3653
+4	415 m/(s^2)	0.6906	soccer	running	0.0206	200	477	715	0.1857 mph	803	Tony	0.1736
+1	913 m/(s^2)	0.946	volleyball	football	0.6161	509	703	920	0.8422 mph	1018	Lise	0.7963
+1	768 m/(s^2)	0.6973	volleyball	football	0.6614	322	573	968	0.9849 mph	856	Lise	0.6032
+1	818 m/(s^2)	0.6808	volleyball	badminton	0.3429	143	462	920	0.6353 mph	1019	Fabrice	0.5987
+3	638 m/(s^2)	0.2875	BASEBALL	baseball	0.3822	38	41	279	0.3599 mph	739	Eriq	0.632
+5	867 m/(s^2)	0.4801	boxing	soccer	0.3003	548	225	362	0.3468 mph	141	Fabrice	0.5232
+0	239 m/(s^2)	0.1253	ice hockey	tennis	0.9273	695	832	593	0.8861 mph	140	Sam	0.0164
+1	879 m/(s^2)	0.6803	volleyball	FOOTBALL	0.4845	206	None	818	0.8072 mph	916	Lise	0.646
+4	561 m/(s^2)	0.5484	soccer	running	0.1016	212	289	793	0.4917 mph	832	Tony	0.2719
+1	827 m/(s^2)	0.914	volleyball	football	0.4998	153	633	829	0.6519 mph	397	Lise	0.8654
+4	488 m/(s^2)	0.7347	TRACK & FIELD	running	0.1719	231	85	768	0.2502 mph	406	Tony	0.3313
+3	896 m/(s^2)	0.1344	baseball	baseball	0.3414	122	144	226	0.2769 mph	628	Michael	0.6937
+6	103 m/(s^2)	0.8341	track & field	golf	0.4979	761	742	105	0.6983 mph	126	Lise	0.5261
+6	168 m/(s^2)	0.9134	golf	golf	0.6894	1056	642	166	0.5983 mph	110	Inan	0.3606
+1	868 m/(s^2)	0.759	volleyball	golf	0.5888	120	517	682	0.8573 mph	1075	Lise	0.6408
+6	226 m/(s^2)	1.0006	Golf	golf	0.8366	1086	649	221	0.6392 mph	-18	Inan	0.4825
+6	295 m/(s^2)	0.9411	golf	golf	0.7277	999	745	63	0.622 mph	-86		0.4661
+3	862 m/(s^2)	0.0943	baseball	baseball	0.4102	63	191	202	0.4179 mph	752	Andrew	0.7603
+4	621 m/(s^2)	0.6451	soccer	running	-0.0218	526	416	720	0.1276 mph	748	Chris	0.231
+3	643 m/(s^2)	0.2217	baseball	baseball	0.3071	298	36	442	0.4405 mph	942	Eriq	0.8304
+1	920 m/(s^2)	0.8034	volleyball	badminton	0.4289	174	537	936	0.8 mph	870	Lise	0.7742
+1	941 m/(s^2)	0.7221	volleyball	football	0.4964	351	586	892	0.8478 mph	860	Lise	0.5669
+3	513 m/(s^2)	-0.0571	baseball	baseball	0.3453	121	206	160	0.1765 mph	701	Eriq	0.7741
+1	909 m/(s^2)	0.5708	volleyball	badminton	0.5188	186	462	1114	0.5761 mph	807	Inan	0.6264
+4	399 m/(s^2)	0.7424	tennis	running	0.0255	126	414	846	0.2895 mph	675	Tony	0.2304
+4	709 m/(s^2)	0.6744	tennis	running	0.1199	107	441	561	0.4985 mph	627	Tony	0.0746
+1	735 m/(s^2)	0.601	volleyball	football	0.6341	321	493	893	0.7799 mph	848	Lise	0.6685
+6	150 m/(s^2)	0.9266	running	baseball	0.8655	1068	645	222	0.3299 mph	-24	Inan	0.572
+1	1033 m/(s^2)	0.8513	volleyball	football	0.4272	421	619	1015	0.8824 mph	581	Lise	0.5567
+0	425 m/(s^2)	0.1619	ice hockey	tennis, motor sports	0.9545	184	1000	777	1.0739 mph	265	Sam	-0.0398
+5	830 m/(s^2)	0.5454	motor sports	volleyball, tennis	0.3651	518	208	639	0.4885 mph	659	Fabrice	0.5133
+6	-62 m/(s^2)	1.002	track & field	golf	0.8939	928	768	-28	0.6795 mph	83	Inan	0.6338
+1	870 m/(s^2)	0.8243	volleyball	badminton	0.6894	228	432	1037	0.8425 mph	975	Lise	0.5966
+4	691 m/(s^2)	0.69	soccer	running	-0.0112	424	243	797	0.3979 mph	688	Tony	0.1127
+5	933 m/(s^2)	0.4101	motor sports	boxing	0.2244	629	206	432	0.4527 mph	414	Fabrice	0.2906
+4	599 m/(s^2)	0.8087	tennis	running	0.0866	344	338	894	0.5158 mph	615	Tony	0.2682
+5	833 m/(s^2)	0.46	motor sports	ice hockey, boxing	0.431	1125	319	337	0.5028 mph	531	fABRICE	0.4239
+1	962 m/(s^2)	0.6499	volleyball	football	0.3368	729	497	1037	1.0407 mph	1041	Lise	0.6828
+0	75 m/(s^2)	0.35	ice hockey	volleyball, tennis	0.9321	372	886	679	0.9126 mph	48	Sam	0.1366
+4	611 m/(s^2)	0.7087	tennis	running	-0.1339	179	378	553	0.2373 mph	569	Tony	0.097
+2	233 m/(s^2)	0.4206	football	track & field	0.5732	825	961	383	0.0205 mph	191	Chris	0.7887
+5	912 m/(s^2)	0.4885	boxing	boxing	0.1813	706	507	194	0.3601 mph	319	Fabrice	0.5642
+2	148 m/(s^2)	0.3602	football	basketball	0.4472	530	1066	456	0.1686 mph	681	Reilly	0.9464
+0	321 m/(s^2)	0.1692	ice hockey	running	1.0194	294	926	925	1.2204 mph	427	Vani	-0.0957
+2	331 m/(s^2)	0.4226	basketball	basketball	0.6662	861	984	551	0.2208 mph	351	Chris	0.8937
+0	107 m/(s^2)	0.2933	ice hockey	tennis	1.0805	289	823	718	n/a	285	Sam	0.1151
+6	156 m/(s^2)	0.8681	badminton	golf	0.6772	861	502	76	0.6794 mph	19	Inan	0.2766
+5	778 m/(s^2)	0.5597	motor sports	ice hockey	0.1987	805	355	112	0.3582 mph	477	Fabrice	0.5313
+2	207 m/(s^2)	0.2762	basketball	track & field	0.5208	1058	931	625	-0.0763 mph	400	Reilly	0.6785
+6	98 m/(s^2)	0.6715	track & field	golf	0.8837	920	727	343	0.5331 mph	-98	Inan	0.1264
+2	293 m/(s^2)	0.4292	football	basketball	0.6131	654	899	586	-0.1218 mph	541	Chris	1.087
+3	793 m/(s^2)	0.0419	baseball	baseball	0.3681	358	6	453	0.2663 mph	924	Andrew	0.8933
+4	538 m/(s^2)	0.8095	NULL	running	0.2105	337	363	730	0.3023 mph	577	Chris	0.1513
+6	114 m/(s^2)	0.6886	running	golf	0.7111	889	734	42	0.61 mph	49	Inan	0.5698
+5	1064 m/(s^2)	0.5414	motor sports	ice hockey, boxing	0.1625	601	46	246	0.3979 mph	386	Fabrice	0.4464
+3	655 m/(s^2)	0.0125	Baseball	baseball	0.2565	-150	43	527	0.4453 mph	971	Andrew	0.7237
+6	190 m/(s^2)	0.9012	golf	golf	0.639	827	677	196	0.7142 mph	-46	Inan	0.3559
+5	799 m/(s^2)	0.3701	motor sports	ice hockey	0.2304	773	208	489	0.2716 mph	485	n/a	0.1881
+4	288 m/(s^2)	0.7364	tennis	running	0.2137	-124	371	683	0.3198 mph	526	Tony	-0.0289
+3	928 m/(s^2)	-0.0213	baseball	boxing	0.4513	310	115	351	0.2981 mph	567	Eriq	0.8196
+2	289 m/(s^2)	0.3153	basketball	track & field	0.6408	839	1098	623	-0.0654 mph	369	Chris	1.0372
+4	354 m/(s^2)	0.5215	tennis	running	0.1527	262	302	911	0.2561 mph	768	Tony	0.1762
+4	595 m/(s^2)	0.4553	tennis	running	0.292	364	-34	607	0.3731 mph	673	Tony	0.1285
+5	847 m/(s^2)	0.6753	boxing	ice hockey, soccer	0.2459	567	100	374	0.3518 mph	510	Fabrice	0.5059
+3	734 m/(s^2)	0.0624	baseball	golf	0.5383	114	137	238	0.3227 mph	714	Eriq	0.6881
+6	14 m/(s^2)	1.059	badminton	golf	0.7407	787	493	125	0.7327 mph	-123	Inan	0.3939
+3	807 m/(s^2)	-0.1574	baseball	baseball	0.2775	172	85	408	0.4289 mph	943	Michael	0.7039
+5	1015 m/(s^2)	0.7559	motor sports	BOXING	0.1949	774	244	360	0.5184 mph	423	Fabrice	0.3547
+6	181 m/(s^2)	1.023	track & field	golf	0.7047	767	462	258	0.5542 mph	-121	Chris	0.4389
+5	943 m/(s^2)	0.7775	boxing	boxing, soccer	0.1143	940	220	207	0.4694 mph	181	Fabrice	0.3261
+4	765 m/(s^2)	0.6423	tennis	running	0.0506	222	365	704	0.321 mph	821	Tony	0.2255
+4	518 m/(s^2)	0.8123	tennis	running	-0.0255	436	269	538	0.4884 mph	714	Tony	0.0052
+1	802 m/(s^2)	0.6704	volleyball	badminton	0.4141		461	1297	0.8713 mph	863	Lise	0.5868
+5	764 m/(s^2)	0.7094	boxing	boxing, ice hockey	0.0855	717	275	279	0.5223 mph	174	Fabrice	0.3413
+6	66 m/(s^2)	0.8097	running	golf	0.7359	865	697	53	0.5746 mph	145	iNAN	0.5627
+6	-99 m/(s^2)	0.8836	badminton	N/A	0.6608	1110	645	-78	0.5731 mph	-148	Inan	0.6137
+1	812 m/(s^2)	0.8153	volleyball	badminton	0.7185	297	736	960	0.7987 mph	1025	Lise	0.8169
+5	793 m/(s^2)	0.5665	motor sports	boxing, soccer	0.3288	782	240	284	0.5587 mph	254	Fabrice	0.4636
+4	496 m/(s^2)	0.7382	soccer	running	-0.1351	302	396	680	0.3165 mph	414	Tony	0.2014
+5	1052 m/(s^2)	0.5051	boxing	boxing, ice hockey	0.2384	919	417	189	0.474 mph	422	Fabrice	0.4436
+3	1009 m/(s^2)	0.1836	baseball	football	0.553	-86	123	406	0.3093 mph	992	Michael	0.7773
+6	141 m/(s^2)	1.181	golf	GOLF	0.6	1020	605	-2	0.5618 mph	-98	Inan	0.422
+4	641 m/(s^2)	0.5853	tennis	running	-0.07	209	378	479	0.4246 mph	738	Tony	0.4766
+2	600 m/(s^2)	0.3961	football	track & field	0.5107	1038	917	642	0.0972 mph	657	Chris	1.0531
+2	373 m/(s^2)	0.4003	basketball	ice hockey	0.5255	978	888	279	0.1578 mph	521	Chris	0.8198
+1	649 m/(s^2)	0.9256	volleyball	badminton	0.2993	545	496	979	0.8536 mph	691	Lise	0.6003
+3	692 m/(s^2)	0.3107	baseball	soccer, ice hockey	0.3407	31	8	309	0.1565 mph	971	Michael	0.741
+6	49 m/(s^2)	0.9483	golf	golf	0.7125	934	651	97	0.5869 mph	-56	Inan	0.4065
+3	813 m/(s^2)	0.2467	baseball	baseball	0.5624	168	156	207	-0.0439 mph	739	Eriq	0.6911
+5	632 m/(s^2)	0.4293	boxing	soccer	0.1345	712	229	288	0.7355 mph	335	Fabrice	0.4064
+1	821 m/(s^2)	0.8167	volleyball	NULL	0.3577	294	407	898	0.6647 mph	872	Lise	0.7906
+1	1024 m/(s^2)	1.0588	volleyball	badminton	0.6254	223	403	1014	0.924 mph	1055	Reilly	0.4367
+0	60 m/(s^2)	0.344	ice hockey	Volleyball, Motor Sports	1.107	354	1086	1031	0.9708 mph	354	ANDREW	0.0061
+0	16 m/(s^2)	0.1765	ice hockey	volleyball	0.8701	339	986	720	0.9851 mph	233	Sam	-0.0329
+2	412 m/(s^2)	0.6629	FOOTBALL	baseball	0.6053	790	946	540	-0.0559 mph	402	Reilly	0.7957
+5	750 m/(s^2)	0.5925	boxing	boxing	0.1758	839	241	492	0.4919 mph	478	Fabrice	0.3838
+1	996 m/(s^2)	0.7382	volleyball	badminton	0.4921	133	413	951	0.9264 mph	879	lISE	0.6302
+1	845 m/(s^2)	0.7861	volleyball	football	0.5989	380	536	960	0.8087 mph	899	Lise	0.5114
+3	724 m/(s^2)	0.1471	baseball	baseball	0.5095	79	60	302	0.4604 mph	800	Andrew	0.807
+6	302 m/(s^2)	1.0405	running	golf	0.7109	836	667	92	0.4368 mph	109	Inan	0.5225
+3	859 m/(s^2)	-0.0773	baseball	baseball	0.4645	43	-10	208	0.3155 mph	752	Andrew	0.7418
+3	732 m/(s^2)	0.3128	baseball	baseball	0.4379	51	143	297	0.338 mph	978	Michael	0.557
+2	492 m/(s^2)	0.399	basketball	track & field	0.6193	806	973	768	0.0601 mph	576	Reilly	0.9657
+2	312 m/(s^2)	0.3643	basketball	track & field	0.5061	725	852	583	0.143 mph	456	Chris	0.865
+6	-53 m/(s^2)	0.8564	golf	golf	0.6575	1007	661	182	0.684 mph	-192	Inan	0.4944
+0	n/a	0.4599	ice hockey	volleyball, tennis	1.0477	399	944	773	0.9361 mph	337	Sam	0.0966
+5	756 m/(s^2)	0.7377	motor sports	boxing, soccer	0.238	566	285	397	0.5707 mph	441	Fabrice	0.3507
+0	178 m/(s^2)	0.483	ice hockey	volleyball	0.9365	567	822	804	0.9388 mph	126	Sam	-0.18
+0	7 m/(s^2)	0.2844	ice hockey	volleyball	1.01	426	1033	900	0.9525 mph	311	Sam	0.1388
+5	751 m/(s^2)	0.6539	boxing	ice hockey, boxing	0.1564	582		510	0.4788 mph	399	Fabrice	0.4818
+5	1005 m/(s^2)	0.6555	motor sports	ice hockey, soccer	0.3723	869	323	408	0.4763 mph	421	Fabrice	0.4932
+2	539 m/(s^2)	0.5013	football	basketball	0.3857	834	806	502	0.2663 mph	733	Reilly	1.0101
+6	16 m/(s^2)	0.9546	running	golf	0.8707	1291	582	116	0.6146 mph	149	Inan	0.3506
+2	390 m/(s^2)	0.3082	basketball	track & field	0.6513	562	975	643	0.0231 mph	488	Reilly	0.8435
+1	1052 m/(s^2)	0.8387	volleyball	badminton	0.7461	276	729	925	0.8431 mph	928	Lise	0.5656
+5	775 m/(s^2)	0.4619	boxing	ice hockey	0.1184	621	194	436	0.4592 mph	397	Fabrice	0.4726
+5	813 m/(s^2)	0.5402	motor sports	ice hockey, boxing	0.1983	686	92	260	0.4097 mph	412	Fabrice	0.3448
+0	323 m/(s^2)	0.0165	ice hockey	volleyball, motor sports	0.7309	432	778	736	0.8749 mph	149	Vani	-0.1581
+5	801 m/(s^2)	0.6585	boxing	soccer	0.2627	680	152	459	0.6726 mph	NULL	Fabrice	0.4102
+3	817 m/(s^2)	0.2737	baseball	baseball	0.2373	-28	232	285	0.3117 mph	539	Eriq	0.7682
+6	-60 m/(s^2)	0.9328	volleyball	golf	0.851	1182	638	175	0.5051 mph	175	Inan	0.5124
+4	281 m/(s^2)	0.6915	soccer	running	0.0372	380	249	715	0.4354 mph	852	Tony	0.1736
+5	941 m/(s^2)	0.65	boxing	soccer, ice hockey	0.3349	540	232	274	0.5189 mph	515	Fabrice	0.4536
+1	890 m/(s^2)	0.835	volleyball	badminton	0.6724	471	494	1080	0.8791 mph	983	Lise	0.5452
+5	1059 m/(s^2)	0.6046	motor sports	ice hockey	0.2372	616	194	429	0.4139 mph	535	Fabrice	0.4386
+5	979 m/(s^2)	0.2986	motor sports	soccer, boxing	0.2643	824	170	344	0.6916 mph	306	Fabrice	0.2994
+3	770 m/(s^2)	0.2444	baseball	baseball	0.4625	-40	188	227	0.0163 mph	897	Chris	0.8687
+3	636 m/(s^2)	0.1795	baseball	baseball	0.5861	-64	57	300	0.2179 mph	782	Michael	0.6655
+6	-35 m/(s^2)	1.0749	track & field	golf	0.7829	1012	894	245	0.6922 mph	159	Inan	0.3123
+0	91 m/(s^2)	0.1809	ice hockey	tennis, motor sports	1.0885	326	772	809	1.0117 mph	249	Vani	-0.0888
+6	25 m/(s^2)	0.8703	running	golf	0.8785	1118	803	58	0.4174 mph	-24	Inan	0.2806
+3	603 m/(s^2)	0.0165	baseball	baseball	0.3602	-75	-40	320	0.426 mph	571	Andrew	0.8725
+1	N/A	0.8911	volleyball	football	0.4643	-67	618	1029	1.0243 mph	953	Lise	0.5142
+6	181 m/(s^2)	0.8053	track & field	golf	0.8695	867	703	-55	0.8372 mph	-96	Inan	0.4096
+0	214 m/(s^2)	0.3077	ICE HOCKEY	tennis	1.069	649	754	659	0.9691 mph	402	Sam	0.1068
+6	23 m/(s^2)	0.9376	track & field	golf	0.5474	1103	706	24	0.6096 mph	-81	Inan	0.3352
+4	467 m/(s^2)	0.4897	soccer	running	0.2407	91	211	705	0.3722 mph	811	Tony	0.2887
+0	86 m/(s^2)	0.3797	ice hockey	volleyball, motor sports	0.8561	476	811	951	1.011 mph	119	Sam	-0.1065
+3	661 m/(s^2)	-0.064	baseball	TENNIS, VOLLEYBALL	0.3475	97	-78	321	0.1843 mph	749	Michael	0.7988
+1	862 m/(s^2)	0.7854	volleyball	badminton	0.7072	270	463	1106	0.7638 mph	998	Lise	0.6372
+3	703 m/(s^2)	0.0592	baseball	baseball	0.3737	152	65	212	0.2326 mph	603	Andrew	0.9326
+0	122 m/(s^2)	0.1746	ice hockey	motor sports	0.8101	447	763	723	1.0304 mph	45	Lise	-0.088
+3	704 m/(s^2)	0.1467	baseball	baseball	0.3814	154	60	241	0.2301 mph	710	Andrew	0.743
+6	-50 m/(s^2)	0.8407	running	golf	0.6354	918	631	-32	0.4132 mph	69	Inan	0.3639
+3	900 m/(s^2)	0.1281	baseball	baseball	0.3713	127	133	121	0.1804 mph	756	Andrew	0.8872
+1	721 m/(s^2)	0.7855	volleyball	football	0.448	692	724	861	0.8304 mph	843	lise	0.768
+4	679 m/(s^2)	0.5964	tennis	running	0.2844	129	394	506	0.2576 mph	574	Inan	0.3951
+4	539 m/(s^2)	0.699	tennis	running	0.0317	476	362	750	0.3966 mph	472	Tony	0.2371
+2	399 m/(s^2)	0.2978	football	basketball	0.5103	875	922	550	0.0385 mph	391	Reilly	0.7936
+2	371 m/(s^2)	0.5531	basketball	basketball	0.6981	807	1086	735	0.1672 mph	601	Reilly	0.7041
+5	1052 m/(s^2)	0.6432	boxing	boxing, soccer	0.2163	680	66	351	0.2974 mph	293	Fabrice	0.2905
+2	441 m/(s^2)	0.4053	football	basketball	0.7887	636	950	370	-0.0113 mph	425	Reilly	0.9215
+1	866 m/(s^2)	0.7455	volleyball	badminton	0.3259	502	432	1106	0.6822 mph	822	Lise	0.8091
+5	850 m/(s^2)	0.379	motor sports	basketball	0.3072	485	152	554	0.6652 mph	486	Fabrice	0.5139
+2	199 m/(s^2)	0.3328	football	track & field	0.7127	778	1012	495	0.0922 mph	518	Chris	0.8139
+5	830 m/(s^2)	0.5572	motor sports	ice hockey, soccer	0.1766	629	76	290	0.4091 mph	429	Fabrice	0.4567
+6	-12 m/(s^2)	0.9615	golf	golf	0.8927	942	600	107	0.6908 mph	41	Inan	0.5257
+2	364 m/(s^2)	0.3815	Basketball	basketball	0.5934	1018	900	576	0.1216 mph	504	Reilly	0.825
+4	328 m/(s^2)	0.5429	tennis	running	0.1449	182	156	797	0.3676 mph	?	Tony	0.0461
+2	465 m/(s^2)	0.3847	FOOTBALL	track & field	0.6618	900	930	484	0.0121 mph	450	Chris	0.8072
+5	869 m/(s^2)	0.5337	motor sports	soccer	0.2731	927	275	273	0.4403 mph	242	Fabrice	0.1599
+1	723 m/(s^2)	0.6559	volleyball	football	0.4951	148	658	960	0.9733 mph	861	Lise	0.4565
+0	72 m/(s^2)	0.2913	ice hockey	volleyball, tennis	1.0405	407	841	460	1.0426 mph	345	Vani	0.0295
+4	583 m/(s^2)	0.5333	tennis	running	0.0278	317	379	787	0.3502 mph	603	Tony	0.3431
+2	525 m/(s^2)	0.3574	football	basketball	0.4282	900	1014	446	0.167 mph	435	Chris	1.092
+0	112 m/(s^2)	0.3792	ice hockey	volleyball	1.038	536	933	910	1.0469 mph	379	Vani	-0.0468
+1	1002 m/(s^2)	0.8525	volleyball	badminton	0.6109	269	556	996	0.7183 mph	870	Lise	0.5829
+2	407 m/(s^2)	0.3458	FOOTBALL	basketball	0.5819	714	823	609	-0.0831 mph	485	Chris	0.9104
+5	1021 m/(s^2)	0.5295	motor sports	soccer, boxing	0.2608	721	149	254	0.2752 mph	234	Fabrice	0.2376
+3	633 m/(s^2)	-0.0942	baseball	baseball	0.3178	-37	-7	13	0.4187 mph	664	Andrew	0.7413
+0	153 m/(s^2)	0.2416	ice hockey	volleyball, tennis	0.9228	678	787	600	0.8817 mph	274	Sam	0.0733
+3	NULL	0.2527	baseball	baseball	0.372	92	65	229	0.4102 mph	796	Eriq	0.7213
+3	693 m/(s^2)	0.0112	baseball	baseball	0.4283	-80	145	9	0.1417 mph	853	Andrew	0.702
+6	-299 m/(s^2)	0.9781	badminton	golf	?	993	726	94	n/a	213	Inan	0.4214
+1	784 m/(s^2)	1.0688	volleyball	badminton	0.7355	382	474	965	0.7386 mph	1017	Lise	0.5026
+3	733 m/(s^2)	0.1028	baseball	baseball	0.5697	154	109	210	0.3883 mph	907	Eriq	0.8268
+3	844 m/(s^2)	-0.0308	baseball	baseball	0.445	62	-61	147	0.1184 mph	770	michael	0.7113
+6	150 m/(s^2)	0.9884	running	running	0.7717	923	771	84	0.6544 mph	11	Inan	0.4846
+3	700 m/(s^2)	0.3792	baseball	Baseball	0.3257	-101	109	390	0.1531 mph	633	Michael	0.5507
+6	-68 m/(s^2)	1.0807	badminton	golf	0.6512	1023	556	119	0.5925 mph	50	Inan	0.3095
+2	410 m/(s^2)	0.5343	football	Track & Field	0.8398	892	968	725	0.0225 mph	597	Chris	0.8134
+2	511 m/(s^2)	0.4269	football	track & field	0.6618	878	957	525	0.0909 mph	629	Reilly	0.6137
+6	172 m/(s^2)	1.039	track & field	golf	0.8797	955	663	553	0.7726 mph	-13	Inan	0.2901
+2	411 m/(s^2)	0.3073	football	track & field	0.7363	922	1063	454	0.1144 mph	368	Chris	0.9373
+0	129 m/(s^2)	0.3336	ice hockey	motor sports	0.893	563	783	885	0.9369 mph	518	Vani	0.0943
+1	918 m/(s^2)	0.8806	volleyball	football	0.4918	368	548	1074	0.892 mph	752	Lise	0.6126
+2	442 m/(s^2)	0.2866	football	track & field	0.6055	760	1018	609	-0.3552 mph	615	Reilly	1.0574
+4	456 m/(s^2)	?	soccer	running	0.1351	323	412	730	0.3424 mph	618	Tony	0.2538
+5	840 m/(s^2)	0.5911		ice hockey	0.0327	466	296	374	0.4263 mph	399	Chris	0.2818
+4	474 m/(s^2)	0.5859	soccer	running	0.2655	229	381	636	0.2041 mph	435	Tony	0.0909
+0	100 m/(s^2)	0.149	ice hockey	motor sports, volleyball	0.7976	502	720	664	0.9149 mph	394	Eriq	0.0746
+6	-97 m/(s^2)	1.0038	track & field	golf	0.8295	983	804	194	0.3764 mph	199	Inan	0.6206
+1	885 m/(s^2)	0.7583	volleyball	football	0.6171	356	582	1111	0.8594 mph	679	Lise	0.6071
+1	1023 m/(s^2)	0.987	volleyball	badminton	0.4909	441	589	1001	0.9374 mph	1164	fABRICE	0.6623
+5	942 m/(s^2)	0.7111	boxing	soccer	0.0915	949	224	469	0.5297 mph	297	Fabrice	0.4312
+6	149 m/(s^2)	0.9193	badminton	golf	0.7169	1010	N/A	241	0.5747 mph	225	Inan	0.5353
+0	38 m/(s^2)	0.4057	ice hockey	volleyball		327	858	716	0.7473 mph	51	Inan	0.0529
+2	494 m/(s^2)	0.4307	football	basketball	0.5707	520	869	304	0.1235 mph	265	Reilly	0.949
+4	302 m/(s^2)	0.8382	soccer	running	0.2111	373	247	707	0.0769 mph	799	Tony	0.2244
+2	345 m/(s^2)	0.4019	basketball	track & field	0.5599	646	1013	540	0.0506 mph	412	Reilly	0.727
+6	262 m/(s^2)	0.8987	badminton	golf	0.9836	994	710	112	n/a	-68	Inan	0.3582
+0	211 m/(s^2)	0.288	ice hockey	tennis, motor sports	0.7805	498	787	862	0.902 mph	209	Sam	-0.2006
+0	428 m/(s^2)	0.227	ice hockey	motor sports, volleyball	0.7592	364	826	925	0.8881 mph	422	sAM	0.2056
+3	968 m/(s^2)	0.0943	baseball	baseball	0.4316	-114	57	55	0.2989 mph	1081	Eriq	0.7763
+3	854 m/(s^2)	0.1198	baseball	baseball	0.2847	-105	-35	476	0.5735 mph	1022	Eriq	0.7382
+0	179 m/(s^2)	-0.0055	ice hockey	volleyball	0.895	508	943	666	0.9606 mph	358	Vani	0.0982
+4	596 m/(s^2)	0.7039	tennis	running	0.2662	280	230	966	0.1714 mph	663	Tony	0.2399
+2	282 m/(s^2)	0.599	football	basketball	0.8557	961	880	540	-0.0919 mph	380	Chris	0.7969
+5	835 m/(s^2)	0.4312	motor sports	boxing	0.1821	806	296	454	0.6592 mph	447	Fabrice	0.4499
+4	650 m/(s^2)	0.7405	soccer	running	0.1829	14	446	737	0.2637 mph	587	Tony	0.0629
+2	205 m/(s^2)	0.4906	basketball		0.7005	533	905	479	-0.0312 mph	588	Chris	1.0122
+4	492 m/(s^2)	0.7857	soccer	running	0.2989	385	307	630	0.2619 mph	715	Tony	0.1949
+0	363 m/(s^2)	0.2861	ice hockey	tennis, motor sports	0.9323	530	955	610	1.0915 mph	238	Sam	0.0324
+5	968 m/(s^2)	0.5724	boxing	ice hockey	0.1388	679	144	57	0.5079 mph	367	Fabrice	0.5594
+2	129 m/(s^2)	0.5099	basketball	basketball	0.6285	1012	962	337	0.0981 mph	500	Reilly	0.7106
+0	112 m/(s^2)	0.0334	ice hockey	volleyball, motor sports	0.9707	475	845	648	1.0497 mph	91	Vani	-0.0552
+1	995 m/(s^2)	0.7404	volleyball	football	0.5986	481	406	1102	0.8067 mph	1091	Lise	0.7621
+6	36 m/(s^2)	0.8186	track & field	golf	0.6574	778	671	130	0.4528 mph	-183	Inan	0.2591
+2	285 m/(s^2)	0.2635	football	basketball	0.6413	1180	1014	441	-0.016 mph	342	Reilly	0.7594
+3	677 m/(s^2)	0.0086	baseball	baseball	0.5319	-16	57	383	N/A	1004	Andrew	0.9854
+4	726 m/(s^2)	0.5076	tennis	baseball	-0.0528	-31	353	414	0.3882 mph	553	Tony	0.1946
+1	785 m/(s^2)	0.7865	volleyball	football	0.5089	215	467	950	0.8661 mph	826	Lise	0.7469
+4	561 m/(s^2)	0.8764	TENNIS	running	None	31	265	841	0.3723 mph	672	Tony	0.0704
+4	382 m/(s^2)	0.8422	soccer	?	0.1524	279	641	836	0.3065 mph	485	Tony	0.1898
+3	664 m/(s^2)	-0.0349	baseball	baseball	0.1757	134	104	280	0.0376 mph	740	Eriq	0.8923
+2	309 m/(s^2)	0.5346	basketball	track & field	0.6979	630	937	440	0.0862 mph	326	Reilly	0.8843
+5	1017 m/(s^2)	0.6664	motor sports	boxing	0.2843	888	39	234	0.4488 mph	680	Fabrice	0.3334
+3	563 m/(s^2)	0.3111	NULL	baseball	0.2721	25	113	412	0.0599 mph	639	Eriq	0.7013
+1	n/a	0.7843	volleyball	badminton	0.4413	397	653	883	0.8923 mph	750	Lise	0.5069
+6	289 m/(s^2)	0.7251	running	golf	0.981	937	731	153	0.8807 mph	38	Sam	0.5365
+6	-54 m/(s^2)	0.9308	golf	golf	0.879	799	743	332	0.6964 mph	-20	Inan	0.4314
+0	313 m/(s^2)	0.3513	ice hockey	track & field	1.1113	484	846	632	0.9902 mph	422	INAN	-0.1116
+2	332 m/(s^2)	0.4135	football	basketball	0.4485	756	971	382	-0.0078 mph	402	Chris	0.8682
+0	72 m/(s^2)	0.0766	ice hockey	volleyball	0.8603	584	840	658	0.7751 mph	377	Vani	-0.0504
+6	-52 m/(s^2)	0.8455	golf	golf	0.829	898	657	9	0.6819 mph	23	Inan	0.5097
+1	805 m/(s^2)	0.8843	volleyball	badminton	0.4862	63	487	971	0.7174 mph	867	Lise	0.7315
+5	772 m/(s^2)	0.7488	boxing	ice hockey, soccer	-0.0226	855	250	314	0.4422 mph	219	Fabrice	0.3731
+1	1091 m/(s^2)	0.9036	volleyball	football	0.5456	257	586	1157	0.8993 mph	837	Lise	0.6804
+5	1129 m/(s^2)	0.4731	boxing	ice hockey	0.1717	857	412	208	0.308 mph	281	Sam	0.2038
+2	304 m/(s^2)	0.4273	basketball	basketball	0.4088	850	920	445	0.2491 mph	592	Chris	0.9871
+2	139 m/(s^2)	0.5544	football	track & field	0.4594	476	877	529	-0.0383 mph	496	Chris	1.1055
+4	690 m/(s^2)	0.618	tennis	running	0.1475	-1	275	426	0.2441 mph	603	Tony	0.3415
+2	237 m/(s^2)	0.3289	basketball	basketball	0.8566	883	1079	429	0.1322 mph	585	Reilly	1.1016
+5	743 m/(s^2)	0.3509	boxing	boxing	0.0757	406	348	72	0.5282 mph	519	Fabrice	0.564
+4	567 m/(s^2)	0.7411	tennis	running	0.3756	-22	571	594	0.2108 mph	437	Tony	0.2229
+5	847 m/(s^2)	0.5598	boxing	ice hockey, boxing	0.2401	906	397	276	0.3837 mph	172	Fabrice	0.4075
+5	705 m/(s^2)	0.3419	motor sports	ice hockey	0.1617	580	343	333	0.521 mph	465	Fabrice	0.5747
+6	27 m/(s^2)	1.2036	track & field	golf	0.8084	1124	800	96	0.5162 mph	39	Fabrice	0.4507
+4	623 m/(s^2)	0.737	tennis	running	0.1685	372	280	862	0.3025 mph	815	Tony	0.2473
+3	738 m/(s^2)	0.1972	baseball	baseball	0.7847	-6	51	86	0.4865 mph	897	Eriq	0.6906
+6	187 m/(s^2)	0.8564	running	golf	0.7834	1106	897	106	0.3232 mph	0	Inan	0.5186
+2	196 m/(s^2)	0.2479	football	track & field	0.7468	677	852	613	0.0894 mph	347	Reilly	0.9186
+6	48 m/(s^2)	0.9212	badminton	golf	0.7122	1164	748	155	0.2405 mph	-13	Inan	0.4129
+4	407 m/(s^2)	0.4797	soccer	running	0.1079	-4	407	702	0.3872 mph	668	Tony	0.2351
+0	353 m/(s^2)	0.2027	ice hockey	motor sports, tennis	1.0256	662	907	470	0.8568 mph	89	Sam	-0.0684
+5	980 m/(s^2)	0.5409	boxing	boxing	0.4109	813	92	605	0.5148 mph	384	Fabrice	0.2537
+5	981 m/(s^2)	0.4454	Motor Sports	boxing, ice hockey	0.2642	819	230	457	0.6085 mph	756	Fabrice	0.3661
+2	269 m/(s^2)	0.5021	football	basketball	0.5028	1020	828	444	0.1433 mph	156	Chris	1.0061
+3	845 m/(s^2)	-0.0235	baseball	baseball	0.2688	52	167	169	0.3138 mph	945	Eriq	0.7791
+2	337 m/(s^2)	0.3213	football	track & field	0.3902	819	707	539	0.0835 mph	497	Chris	0.9087
+4	489 m/(s^2)	0.7653	RUNNING	running	0.129	214	514	705	0.237 mph	377	Tony	0.1444
+0	168 m/(s^2)	0.2072	ice hockey	golf	1.153	382	870	941	1.1199 mph	142	Sam	-0.0862
+5	819 m/(s^2)	0.4566	boxing	ice hockey, boxing	0.2141	560	421	238	0.568 mph	515	Fabrice	0.3581
+5	736 m/(s^2)	0.3267	boxing	soccer, ice hockey	0.1311	770	249	354	0.433 mph	388	Fabrice	0.3376
+3	442 m/(s^2)	0.128	baseball	baseball	0.4118	12	21	521	0.1941 mph	856	Andrew	0.8115
+2	460 m/(s^2)	0.3584	baseball	basketball	0.4253	796	804	673	0.0397 mph	644	Reilly	0.9354
+1	1067 m/(s^2)	0.7785	volleyball	football	0.4544	431	703	907	0.66 mph	732	Lise	0.6534
+6	159 m/(s^2)	1.0474	track & field	golf	0.6274	840	663	302	0.602 mph	94	Inan	0.6376
+5	924 m/(s^2)	0.5866	boxing	ice hockey	0.2486	1005	401	564	0.3779 mph	357	Fabrice	0.3702
+2	533 m/(s^2)	0.4212	boxing	track & field	0.4571	848	1225	480	0.0024 mph	361	Chris	1.1489
+4	321 m/(s^2)	0.5388	tennis	running	0.1809	323	352	879	0.2461 mph	599	Tony	0.3949
+6	236 m/(s^2)	0.8372	n/a	golf	0.9289	1196	926	105	0.4139 mph	59	Inan	0.5621
+2	210 m/(s^2)	0.2602	football	track & field	0.6729	756	974	714	0.0489 mph	480	Reilly	0.8271
+6	149 m/(s^2)	0.9917	RUNNING	golf	0.728	1071	479	250	0.3564 mph	115	Inan	0.5087
+5	860 m/(s^2)	0.6349	baseball	ice hockey, soccer	0.4689	621	275	605	0.5653 mph	468	Fabrice	0.4477
+0	270 m/(s^2)	0.1869	ice hockey	volleyball	1.0051	441	766	765	0.991 mph	192	Vani	0.1066
+6	102 m/(s^2)	0.9384	track & field	baseball	0.7273	1265	751	n/a	0.8366 mph	63	Inan	0.3698
+6	-20 m/(s^2)	0.7818	golf	golf	0.7242	1086	763	218	0.5751 mph	165	Inan	0.3599
+1	802 m/(s^2)	0.8237	VOLLEYBALL	football	0.7398	157	569	1071	0.5325 mph	871	Lise	0.6682
+4	580 m/(s^2)	0.9723	soccer	running	0.1204	253	453	656	0.3557 mph	572	Tony	0.1408
+5	788 m/(s^2)	0.6123	boxing	ice hockey, boxing	0.2444	526	191	279	0.5465 mph	337	Fabrice	0.7211
+1	797 m/(s^2)	0.8067	volleyball	badminton	0.2945	288	559	1187	0.8726 mph	940	Lise	0.5251
+5	1026 m/(s^2)	0.5613	boxing	soccer	-0.104	826	127	359	0.6313 mph	218	Fabrice	0.4002
+0	124 m/(s^2)	0.5134	ice hockey	motor sports, volleyball	1.1204	367	809	663	0.7286 mph	218	Vani	-0.1806
+3	740 m/(s^2)	-0.0198	baseball	Baseball	0.4833	176	155	232	0.1257 mph	711	Michael	0.7227
+3	474 m/(s^2)	0.0443	baseball	baseball	0.3119	-81	230	48	0.0102 mph	735	Michael	0.9365
+2	508 m/(s^2)	0.2634	football	TRACK & FIELD	0.6896	865	1016	458	0.119 mph	390	Reilly	0.8904
+4	704 m/(s^2)	1.0252	soccer	running	0.0888	-31	212	686	0.3594 mph	801	Eriq	0.0995
+2	574 m/(s^2)	0.2194	football	track & field	0.7025	578	1093	795	-0.1684 mph	443	Chris	0.8126
+3	844 m/(s^2)	0.31	baseball	baseball	0.2456	187	149	402	0.6306 mph	778	Michael	0.6945
+6	30 m/(s^2)	0.9559	BADMINTON	golf	0.825	776	585	-10	0.6687 mph	-25	INAN	0.2762
+6	60 m/(s^2)	0.9684	golf	golf	0.8039	1281	749	75	0.4411 mph	93	Inan	0.5308
+0	180 m/(s^2)	0.2982	N/A	tennis, motor sports	0.9717	583	953	779	0.9136 mph	138	NULL	0.1614
+5	751 m/(s^2)	0.4777	motor sports	boxing, ice hockey	0.3685	724	223	278	0.4892 mph	523	Fabrice	0.4989
+5	876 m/(s^2)	0.7776	motor sports	ice hockey, boxing	0.3862	719	191	288	0.6094 mph	406	Fabrice	0.2682
+6	187 m/(s^2)	1.0755	soccer	golf	0.7924	1090	707	59	0.7431 mph	118	Inan	0.5571
+5	764 m/(s^2)	0.6932	boxing	ice hockey, soccer	0.0356	506	229	387	0.326 mph	695	Fabrice	0.3507
+6	-79 m/(s^2)	0.8084	badminton	golf	0.8982	843	630	211	0.6698 mph	-268	Inan	0.4711
+6	-75 m/(s^2)	1.0146	golf	golf	0.759	1121	735	82	0.4975 mph	-27	Michael	0.4664
+1	768 m/(s^2)	0.7818	volleyball	badminton	0.4039	190	635	1166	0.9147 mph	997	Lise	0.6426
+3	794 m/(s^2)	0.3029	baseball	baseball	0.5118	316	148	415	0.3286 mph	842	Andrew	0.8198
+5	1039 m/(s^2)	0.5798	motor sports	soccer	0.0869	783	126	214	0.5094 mph	543	Fabrice	0.5703
+5	754 m/(s^2)	0.4851	boxing	ice hockey	0.2662	492	64	166	0.7412 mph	645	Fabrice	0.3956
+0	-36 m/(s^2)	0.2488	ice hockey	motor sports	0.9591	390	739	749	1.035 mph	80	Sam	-0.0556
+4	461 m/(s^2)	0.6174	soccer	n/a	0.2537	44	372	803	0.3827 mph	642	Fabrice	0.1527
+1		0.6901	volleyball	football	0.6005	165	694	941	0.8957 mph	794	Lise	0.7013
+6	185 m/(s^2)	0.9276	golf	golf	0.7283	1190	632	218	0.6598 mph	204	Inan	0.446
+3	863 m/(s^2)	0.0599	baseball	baseball	0.3143	39	151	382	0.3651 mph	586	Vani	0.8574
+6	50 m/(s^2)	0.8828	baseball	golf	0.9939	590	811	-26	0.7715 mph	208	Inan	n/a
+4	486 m/(s^2)	0.7178	soccer	running	-0.0577	440	283	578	0.1834 mph	706	Tony	0.0494
+1	920 m/(s^2)	0.9962	volleyball	badminton	0.6082	173	586	1001	0.9931 mph	904	Lise	0.8131
+0	234 m/(s^2)	0.5357	ice hockey	volleyball, tennis	1.0683	712	827	896	0.8929 mph	242	Sam	-0.0058
+3	442 m/(s^2)	0.0118	baseball	baseball	0.3903	8	149	439	0.3043 mph	537	Michael	0.7432
+0	32 m/(s^2)	0.3657	ice hockey	TENNIS	1.2278	516	685	827	1.0565 mph	332	Sam	0.1411
+6	-27 m/(s^2)	0.9793	Golf	None	0.7766	1067	565	65	0.6401 mph	-62	Inan	0.6366
+1	669 m/(s^2)	0.5969	volleyball	football	0.4756	45	544	996	0.6696 mph	963	Lise	0.6931
+0	195 m/(s^2)	0.321	ice hockey	tennis, volleyball	0.9935	485	823	625	0.7622 mph	314	Vani	0.0481
+0	83 m/(s^2)	0.3418	ice hockey	tennis, motor sports	0.9978	528	747	554	0.8398 mph	392	Vani	0.1079
+1	825 m/(s^2)	0.8233	volleyball	badminton	0.3877	136	457	1215	0.7792 mph	978	Lise	0.6724
+3	673 m/(s^2)	-0.0898	baseball	baseball	0.1905	162	16	290	0.095 mph	410	Andrew	0.824
+6	178 m/(s^2)	0.8889	track & field	golf	0.7625	1067	728	16	0.4767 mph	107	Inan	0.3403
+3	634 m/(s^2)	0.1988	baseball	badminton	0.6016	9	-33	225	0.3453 mph	468	Eriq	0.6823
+5	847 m/(s^2)	0.5019	motor sports	soccer, ice hockey	0.1871	876	139	183	0.3853 mph	625	Fabrice	0.4009
+5	841 m/(s^2)	0.6403	boxing	boxing	0.2365	671	205	291	0.5528 mph	407	Fabrice	0.2706
+3	830 m/(s^2)	0.0666	baseball	baseball	0.3591	221	-102	550	0.3735 mph	797	Michael	0.8059
+3	671 m/(s^2)	-0.1308	baseball	running	0.3703	105	224	103	0.2153 mph	823	Andrew	0.8232
+1	959 m/(s^2)	0.8426	volleyball	badminton	0.4781	246	494	1069	0.7293 mph	980	Lise	0.6958
+4	491 m/(s^2)	0.5391	soccer	running	0.0485	397	158	993	0.0711 mph	589	Tony	0.1244
+0	167 m/(s^2)	0.3799	ice hockey	tennis	1.0659	431	701	797	0.9524 mph	323	Sam	-0.1153
+3	859 m/(s^2)	0.2158	baseball	football	0.2685	206	9	197	0.3123 mph	686	Eriq	0.6647
+4	726 m/(s^2)	0.7228	football	running	0.1956	115	374	755	0.1716 mph	526	Tony	0.1199
+5	739 m/(s^2)	0.5818	BOXING	boxing, ice hockey	0.0969	653	236	208	0.5129 mph	287	Fabrice	0.24
+4	428 m/(s^2)	0.6349	tennis	running	0.2158	359	207	701	0.3767 mph	677	Tony	0.1276
+5	888 m/(s^2)	0.644	boxing	boxing	0.3214	607	419	505	0.4596 mph	497	Fabrice	0.463
+1	619 m/(s^2)	0.673	volleyball	badminton	0.3688	164	486	822	0.9344 mph	759	Lise	0.6229
+3	605 m/(s^2)	0.006	baseball	tennis	0.266	-66	146	40	0.306 mph	650	Andrew	0.7004
+2	259 m/(s^2)	0.3611	basketball	track & field	0.6965	658	857	478	0.1929 mph	208	Chris	1.0911
+1	799 m/(s^2)	0.8817	volleyball	badminton	0.5966	240	557	991	0.7172 mph	560	Lise	0.6219
+1	699 m/(s^2)	0.7993	volleyball	badminton	0.501	478	533	934	0.8207 mph	833	Lise	0.9079
+4	851 m/(s^2)	0.6079	soccer	running	0.1846	354	199	687	0.3754 mph	853	Tony	0.1304
+6	-189 m/(s^2)	0.9417	running	golf	0.7985	834	713	98	0.5905 mph	78	Inan	0.4741
+2	420 m/(s^2)	0.2582	basketball	basketball	0.7269	813	941	607	0.0518 mph	594	Chris	1.0753
+3	474 m/(s^2)	0.0197	baseball	football	0.5378	98	40	421	0.3779 mph	832	Reilly	0.7335
+1	799 m/(s^2)	1.0484	volleyball	football	0.6332	269	421	740	0.9728 mph	1226	Lise	0.6069
+6	-42 m/(s^2)	0.8927	running	golf	0.8705	1086	571	164	NULL	-98	Inan	0.3324
+1	1012 m/(s^2)	0.7883	volleyball	badminton	0.5534	46	474	975	0.7709 mph	1118	Lise	0.6204
+6	-51 m/(s^2)	0.9091	running	golf	0.8006	766	586	83	0.7713 mph	16	Inan	0.321
+5	901 m/(s^2)	0.4661	motor sports	soccer, boxing	0.123	654	411	408	0.3879 mph	403	Fabrice	0.4144
+2	525 m/(s^2)	0.4396	football	soccer, boxing	0.4991	920	990	629	-0.0437 mph	565	Reilly	1.016
+0	158 m/(s^2)	0.4112	ice hockey	motor sports	0.984	623	825	806	0.8426 mph	249	Sam	-0.122
+4	447 m/(s^2)	0.9131	soccer	running	-0.0433	167	374	733	0.3076 mph	613	Tony	0.2022
+4	674 m/(s^2)	0.8089	soccer	running	0.1177	321	424	658	0.2965 mph	925	Tony	0.073
+6	177 m/(s^2)	0.9408	golf	golf	0.674	941	616	149	0.7381 mph	129	Inan	0.3772
+0	361 m/(s^2)	0.3254	football	motor sports	0.8693		574	754	0.7984 mph	132	Sam	0.0027
+0	213 m/(s^2)	0.1661	ice hockey	volleyball, motor sports	0.7671	408	925	939	1.1239 mph	308	Vani	0.1273
+5	861 m/(s^2)	0.415	boxing	ice hockey	0.2468	662	141	426	0.3911 mph	231	Fabrice	0.1569
+5	1036 m/(s^2)	0.5328	motor sports	boxing, soccer	0.4397	598	345	611	0.6579 mph	387	Fabrice	0.4084
+4	629 m/(s^2)	0.6338	tennis	running	0.0646	287	507	548	0.4868 mph	667	Tony	0.4154
+3	671 m/(s^2)	0.3771	baseball	baseball	0.5421	-118	88	374	0.1756 mph	843	Michael	0.5739
+6	-86 m/(s^2)	1.1293	golf	golf	0.6957	901		234	0.568 mph	-388	Inan	0.3717
+0	281 m/(s^2)	0.0522	ice hockey	tennis	0.7175	499	849	849	0.989 mph	125	Vani	0.1169
+3	518 m/(s^2)	0.0194	Baseball	BASEBALL	0.4136	165	38	139	0.38 mph	785	Michael	0.7512
+3	730 m/(s^2)	0.1413	baseball	baseball	0.5539	174	85	375	0.3334 mph	533	Michael	0.8575
+2	253 m/(s^2)	0.4299	basketball	track & field	0.5223	1201	1154	612	-0.0023 mph	626	Reilly	0.8093
+4	357 m/(s^2)	0.411	tennis	running	0.156	217	407	889	0.2001 mph	549	Tony	0.1652
+2	582 m/(s^2)	0.3625	football	basketball	0.5812	578	1007	683	-0.0042 mph	466	Reilly	0.7918
+0	-7 m/(s^2)	0.0763	ice hockey	motor sports, volleyball	1.3198	369	869	743	N/A	211	Sam	-0.0233
+5	817 m/(s^2)	0.4064	boxing	soccer, boxing	0.2425	684	48	564	0.7421 mph	281	Fabrice	0.4065
+2	281 m/(s^2)	0.3327	football	basketball	0.5777	659	807	945	-0.0317 mph	530	Chris	1.0987
+2	491 m/(s^2)	0.5141	football	basketball	0.6438	583	950	394	0.2125 mph	432	Chris	1.0681
+6	49 m/(s^2)	0.8408	track & field	golf	0.7533	941	789	208	0.511 mph	218	Inan	0.3993
+5	891 m/(s^2)	0.3674	None	boxing, soccer	0.0834	592	247	356	0.3965 mph	331	Fabrice	0.56
+4	495 m/(s^2)	0.659	soccer	running	0.0578	239	231	624	0.3889 mph	860	tony	0.1039
+5	863 m/(s^2)	0.4632	motor sports	ice hockey	0.0249	790	224	360	0.4386 mph	393	FABRICE	0.3791
+5	810 m/(s^2)	0.5924	boxing	ice hockey, boxing	0.4022	732	138	296	0.3917 mph	506	Fabrice	0.6071
+0	287 m/(s^2)	0.2659	ice hockey	motor sports	0.9702	552	780	722	0.9195 mph	344	Sam	-0.0311
+1	831 m/(s^2)	0.7864	volleyball	football	0.3826	221	604	995	0.6372 mph	876	Lise	0.7362
+5	684 m/(s^2)	0.7595	motor sports	ice hockey	0.3644	543	134	418	0.2895 mph	429	Fabrice	0.5477
+1	979 m/(s^2)	0.7601	volleyball	football	0.6227	290	464	945	0.9945 mph	984	Lise	0.5723
+6	-37 m/(s^2)	0.9255	badminton	golf	0.7748	919	808	125	0.4851 mph	8	Inan	0.6496
+6	-100 m/(s^2)	1.2145	baseball	golf	0.6533	738	679	143	0.7655 mph	-74	Inan	0.2874
+1	864 m/(s^2)	0.7644	volleyball	football	0.6581	420	677	916	0.8229 mph	746	LISE	0.7706
+5	860 m/(s^2)	0.4678	motor sports	soccer, ice hockey	0.3277	600	293	479	0.4465 mph	484	Fabrice	0.4029
+5	885 m/(s^2)	0.7836	boxing	boxing, soccer	0.1422	668	22	416	0.6915 mph	579	Fabrice	0.5905
+0	47 m/(s^2)	0.1514	ice hockey	volleyball	0.8088	524	768	993	1.0183 mph	415	Sam	-0.0193
+3	624 m/(s^2)	0.1617	baseball	baseball	0.2964	-110	37	296	0.3784 mph	622	Michael	0.7007
+6	-40 m/(s^2)	0.9976	badminton	golf	0.7221	917	504	-112	0.8695 mph	3	Inan	0.2753
+3	674 m/(s^2)	0.1081	baseball	baseball	0.5195	26	87	308	0.5592 mph	791	Eriq	0.5827
+1	752 m/(s^2)	0.6284	volleyball	badminton	0.4056	199	732	794	0.7237 mph	897	Lise	0.7307
+2	227 m/(s^2)	0.4227	football	track & field	0.4492	826	985	696	0.1055 mph	501	Reilly	0.9117
+0	70 m/(s^2)	0.2606	ice hockey	motor sports, volleyball	0.8262	190	873	665	1.1527 mph	-7	Lise	-0.0862
+1	1008 m/(s^2)	0.7994	volleyball	badminton	0.586	256	800	866	0.9457 mph	1019	Lise	0.6722
+6	29 m/(s^2)	0.8459	badminton	golf	0.8052	1060	809	171	0.4997 mph	-158	Inan	0.5415
+0	-4 m/(s^2)	0.3163	ice hockey	tennis	0.7378	593	811	808	1.0674 mph	169	Vani	-0.0404
+6	155 m/(s^2)	None	golf	golf	0.8354	945	725	-5	0.2494 mph	-58	Inan	0.3483
+1	1045 m/(s^2)	0.9411	volleyball	badminton	0.3864	239	467	1023	0.6354 mph	1157	Lise	0.6739
+6	176 m/(s^2)	1.0117	badminton	golf	0.7451	1008	733	290	0.7598 mph	37	Inan	0.4938
+5	694 m/(s^2)	0.3595	boxing	ice hockey	0.0411	314	377	381	0.3332 mph	134	Fabrice	0.6516
+0	210 m/(s^2)	0.139	ice hockey	volleyball	0.9115	NULL	853	854	0.8662 mph	-40	Vani	0.1005
+2	214 m/(s^2)	0.5634	basketball	track & field	0.8583	613	884	579	-0.1713 mph	441	Reilly	0.9364
+4	698 m/(s^2)	0.8172	tennis	running	0.0314	94	419	N/A	0.2992 mph	415	Tony	0.1977
+4	390 m/(s^2)	0.6548	soccer	running	0.0899	468	278	574	0.3925 mph	570	TONY	0.1799
+4	493 m/(s^2)	0.9643	tennis	running	0.003	335	241	859	0.3868 mph	786	Tony	0.1347
+1	877 m/(s^2)	0.7384	volleyball	football	0.5058	247	487	937	0.6773 mph	922	Lise	0.6918
+2	418 m/(s^2)	0.6386	BASKETBALL	basketball	0.7501	887	959	571	-0.0388 mph	658	Michael	0.8548
+4	712 m/(s^2)	0.5513	soccer	running	0.1677	121	340	NULL	0.4195 mph	721	Tony	0.0371
+5	884 m/(s^2)	0.5869	Boxing	ice hockey, boxing	0.2962	706	191	461	0.2658 mph	173	Inan	0.5328
+5	904 m/(s^2)	0.4096	motor sports	boxing, ice hockey	0.3516	731	153	316	0.4573 mph	350	Fabrice	0.4353
+1	880 m/(s^2)	0.5832	volleyball	badminton	0.4164	187	525	913	0.7951 mph	725	Lise	0.7001
+6	73 m/(s^2)	0.6564	track & field	golf	0.592	1049	642	107	0.6535 mph	-15	Reilly	0.3511
+3	688 m/(s^2)	0.2707	baseball	baseball	0.3984	226	327	282	0.1941 mph	903	Michael	0.7741
+0	-54 m/(s^2)	0.2777	ice hockey	motor sports	None	493	673	998	1.0108 mph	463	sAM	0.1378
+5	601 m/(s^2)	0.3642	boxing	ice hockey	0.1749	742	338	477	0.5079 mph	626	Vani	0.3542
+1	678 m/(s^2)	0.8292	volleyball	football	0.507	237	712	1019	0.6925 mph	1060	Lise	0.5957
+3	953 m/(s^2)	-0.1218	baseball	baseball	0.4254	84	-58	?	0.0561 mph	476	Michael	0.7476
+4	470 m/(s^2)	0.7697	tennis	running	0.2639	396	274	919	0.4653 mph	382	Tony	0.2399
+4	614 m/(s^2)	0.7606	tennis	running	0.1296	522	210	748	0.2605 mph	646	Tony	0.387
+2	319 m/(s^2)	0.3355	basketball	track & field	0.4072	692	927	357	0.0316 mph	458	Chris	0.9143
+6	-6 m/(s^2)	0.9138	running	football	0.9947	1137	830	211	0.4702 mph	114	Inan	0.2475
+6	333 m/(s^2)	0.6473	soccer	golf	0.5175	1059	676	-43	0.6144 mph	60	Inan	0.2319
+2	529 m/(s^2)	0.3018	football	track & field	0.7311	843	994	334	0.1494 mph	478	Inan	0.9959
+6	237 m/(s^2)	0.9692	running	golf	0.734	989	838	259	0.4501 mph	71	Inan	0.4163
+4	465 m/(s^2)	0.4441	tennis	running	0.0863	-86	379	669	0.1843 mph	822	Tony	0.4097
+5	921 m/(s^2)	0.5763	boxing	running	0.0289	715	297	475	0.6766 mph	368	Fabrice	0.2832
+0	176 m/(s^2)	0.521	ice hockey	tennis, volleyball	1.1301	724	971	878	0.8951 mph	460	Vani	0.0814
+0	176 m/(s^2)	0.3075	ice hockey	volleyball, tennis	0.8399	230	786	930	1.0214 mph	286	Sam	-0.0257
+3	484 m/(s^2)	0.0975	baseball	baseball	0.3669	-130	31	56	0.1866 mph	?	eRIQ	0.7958
+1	661 m/(s^2)	0.9433	Volleyball	football	0.5309	-4	590	1147	0.9091 mph	864	Lise	0.6684
+3	625 m/(s^2)	0.0109	baseball	baseball	0.2229	87	102	388	0.1077 mph	719	Eriq	0.6777
+5	756 m/(s^2)	0.2231	motor sports	soccer	0.3754	686	None	368	0.5703 mph	301	Fabrice	0.2951
+2	273 m/(s^2)	0.4812	football	basketball	0.6936	731	1069	465	0.0798 mph	442	Chris	0.9062
+5	1100 m/(s^2)	0.4185	boxing	soccer, ice hockey	0.0555	459	362	303	0.273 mph	364	Fabrice	0.0977
+0	199 m/(s^2)	0.2824	ice hockey	golf	0.9033	390	787	742	1.0038 mph	100	Lise	-0.0663
+3	436 m/(s^2)	-0.2483	baseball	baseball	0.4612	112	16	21	0.4338 mph	858	eriq	0.7883
+3	487 m/(s^2)	-0.2004	baseball	baseball	0.4258	105	-198	334	0.1598 mph	754	Andrew	0.7987
+5	1124 m/(s^2)	0.9168	Boxing	boxing, ice hockey	0.182	583	149	247	0.7606 mph	287	Fabrice	0.3435
+6	-144 m/(s^2)	0.9232	track & field	golf	0.7462	1005	619	78	0.6223 mph	-205	Inan	0.2901
+6	-42 m/(s^2)	0.8775	track & field	golf	0.7934	902	614	228	0.7512 mph	140	Inan	0.4402
+4	475 m/(s^2)	0.9206	soccer	running	-0.0244	394	285	679	0.2051 mph	643	Tony	0.1999
+4	664 m/(s^2)	0.7096	tennis	running	-0.0826	153	290	925	0.154 mph	711	Tony	0.4411
+1	774 m/(s^2)	0.5858	volleyball	football	0.6054	504	734	981	0.7929 mph	936	Lise	0.6012
+5	1068 m/(s^2)	0.5597	boxing	soccer, ice hockey	0.3039	663	225	434	0.3144 mph	574	Fabrice	0.3615
+6	-44 m/(s^2)	0.9752	badminton	golf	0.8612	943	631	85	0.372 mph	-58	Inan	0.1939
+6	134 m/(s^2)	0.7398	golf	golf	0.4884	961	684	68	0.6548 mph	237	Inan	0.5306
+5	773 m/(s^2)	0.5292	boxing	ice hockey	0.1508	633	157	263	0.6084 mph	500		0.5551
+2	301 m/(s^2)	0.4601	football	basketball	0.6592	464	920	571	0.0004 mph	517	Reilly	0.9299
+4	463 m/(s^2)	0.7009	soccer	running	0.0102	493	343	578	0.426 mph	670	Chris	0.2858
+6	72 m/(s^2)	0.8843	track & field	golf	0.9861	903	629	0	0.5298 mph	46	Inan	0.383
+1	932 m/(s^2)	0.7736	volleyball	badminton	0.3551	72	655	879	0.7289 mph	925	Lise	0.8353
+0	18 m/(s^2)	0.3404	ice hockey	baseball	0.9726	326	814	792	0.897 mph	310	Sam	-0.0327
+6	-50 m/(s^2)	1.051	badminton	golf	0.7016	1064	733	50	0.4459 mph	-24	Inan	0.4721
+0	n/a	0.2231	ice hockey	volleyball	0.8551	398	624	1091	1.0678 mph	326		-0.0028
+2	588 m/(s^2)	0.3515	football	track & field	0.7096	957	977	607	0.2275 mph	716	Reilly	1.0714
+1	722 m/(s^2)	0.6304	volleyball	football	0.4042	381	343	841	0.7295 mph	834	Lise	0.6764
+2	260 m/(s^2)	0.4442	basketball	None	0.6572	715	956	642	-0.0672 mph	340	Chris	0.8122
+5	849 m/(s^2)	0.5122	motor sports	soccer, ice hockey	0.1029	489	132	672	0.4356 mph	338	Fabrice	0.1103
+6	86 m/(s^2)	0.9059	running	ice hockey	0.7427	1063	583	123	0.7706 mph	82	Inan	0.3237
+6	245 m/(s^2)	1.0279	golf	golf	0.6611	1060	681	175	0.6994 mph	164	Inan	0.2312
+5	819 m/(s^2)	0.6554	boxing	ice hockey	0.1938	667	142	?	0.2063 mph	505	fabrice	0.4734
+0	411 m/(s^2)	0.2688	ice hockey	motor sports	0.8906	288	858	1007	1.0242 mph	229	Chris	-0.1279
+6	0 m/(s^2)	0.9789	badminton	golf	0.6229	924	666	15	0.4458 mph	335	Inan	0.3142
+0	276 m/(s^2)	0.3987	ice hockey	motor sports, volleyball	1.0473	430	965	852	0.857 mph	257	Sam	0.1337
+1	690 m/(s^2)	0.8084	volleyball	football	0.487	266	576	858	0.9119 mph	892	Lise	0.557
+3	713 m/(s^2)	0.2275	baseball	BASEBALL	0.3055	-87	44	385	0.3099 mph	729	Andrew	0.6365
+1	743 m/(s^2)	0.66	volleyball	badminton	0.4013	148	574	943	0.7093 mph	893	Lise	0.7228
+5	853 m/(s^2)	0.5235	boxing	boxing, soccer	0.1669	516	260	436	0.7015 mph	271	Fabrice	0.3176
+3	793 m/(s^2)	0.0897	baseball	baseball	0.3789	112	6	207	0.4382 mph	745	Eriq	0.8494
+1	894 m/(s^2)	0.8202	volleyball	football	0.71	375	630	891	0.9997 mph	941	Lise	0.5612
+0	95 m/(s^2)	0.1685	ice hockey	running	1.2443	423	958	757	1.0836 mph	309	Sam	0.0281
+1	962 m/(s^2)	0.8281	volleyball	badminton	0.6433	526	794	1109	0.8664 mph	729	Lise	0.6945
+0	175 m/(s^2)	0.2521	ice hockey	tennis	0.8584	349	845	683	0.8442 mph	114	Sam	-0.1774
+2	271 m/(s^2)	0.4696	basketball	basketball	0.544	892	1107	564	-0.1218 mph	448	Chris	1.0612
+0	165 m/(s^2)	0.2091	ice hockey	tennis, volleyball	0.8886	391	750	731	0.9052 mph	78	Vani	-0.1963
+0	82 m/(s^2)	0.4111	NULL	motor sports	0.9828	618	814	852	1.0081 mph	113	Tony	0.0491
+5	856 m/(s^2)	0.5766	motor sports	soccer	0.1482	547	224	443	0.5383 mph	600	Fabrice	0.3275
+4	596 m/(s^2)	0.6729	tennis	running	0.0199	446	376	433	0.2677 mph	497	Tony	0.2091
+6	115 m/(s^2)	0.8547	badminton	golf	0.7845	968	570	311	0.5936 mph	146	Inan	0.3289
+4	330 m/(s^2)	0.7762	tennis	running	0.1166	375	370	607	0.3042 mph	600	Tony	0.0766
+4	642 m/(s^2)	0.6236	tennis	running	0.0383	74	351	765	0.1886 mph	838	Inan	0.0883
+0	127 m/(s^2)	0.1524	ice hockey	golf	0.9976	111	823	947	1.1499 mph	142	Vani	0.0389
+1	803 m/(s^2)	0.8464	volleyball	badminton	0.6814	230	513	1028	0.942 mph	939	Lise	0.7796
+2	108 m/(s^2)	0.3001	baseball	basketball	0.5126	908	978	780	-0.1524 mph	525	Chris	0.7951
+4	706 m/(s^2)	0.7215	tennis	running	0.0191	306	408	506	0.2655 mph	872	Lise	0.2432
+3	622 m/(s^2)	0.169	baseball	baseball	0.2892	-109	97	213	0.422 mph	744	Michael	0.5686
+4	751 m/(s^2)	0.6799	soccer	running	0.2122	465		1037	0.1593 mph	759	Tony	0.2244
+5	743 m/(s^2)	0.6127	motor sports	soccer	0.3562	647	231	544	0.7333 mph	237	Fabrice	0.2985
+3	561 m/(s^2)	0.0716	baseball	baseball	0.4097	276	83	317	0.4429 mph	751	Eriq	0.7705
+0	-88 m/(s^2)	0.36	ice hockey	golf	0.9758	236	798	673	0.8998 mph	283	Vani	-0.174
+4	451 m/(s^2)	0.8521	soccer	running	0.1414	119	413	879	0.439 mph	375	Tony	0.2344
+5	527 m/(s^2)	0.6915		boxing, ice hockey	0.3163	402	55	485	0.5301 mph	314	Fabrice	0.6007
+2	705 m/(s^2)	0.4538	basketball	basketball	0.54	622	859	629	-0.089 mph	289	Reilly	0.8119
+3	723 m/(s^2)	0.0586	baseball	baseball	0.3309	362	133	114	0.4137 mph	687	Eriq	0.995
+0	291 m/(s^2)	0.1632	ice hockey	tennis, volleyball	0.7862	769	819	1002	0.8947 mph	256	Sam	-0.1615
+2	425 m/(s^2)	0.4284	basketball	baseball	0.5229	639	1021	579	0.1546 mph	618	Reilly	0.8812
+6	145 m/(s^2)	0.8239	running	golf	0.7074	879	730	254	0.5318 mph	-107	Inan	0.3405
+6	235 m/(s^2)	0.8351	volleyball	golf	0.6565	741	711	41	0.5193 mph	92	Inan	0.3432
+0	-39 m/(s^2)	0.3885	ice hockey	motor sports	0.9893	466	813	900	0.9817 mph	472	Vani	-0.1862
+3	658 m/(s^2)	-0.0643	baseball	ice hockey, boxing	0.475	298	-48	455	0.3544 mph	664	Eriq	0.5814
+3	628 m/(s^2)	-0.051	baseball	basketball	0.3506	135	-28	235	0.0872 mph	724	Eriq	0.6986
+6	175 m/(s^2)	1.0478	golf	badminton	0.9224	1031	573	145	0.3838 mph	227	Inan	0.499
+6	-267 m/(s^2)	1.0277	running	golf	0.7918	1029	695	2	0.4951 mph	88	Inan	0.3922
+0	83 m/(s^2)	0.2281	ice hockey	volleyball	0.8012	535	715	698	0.9515 mph	330	Andrew	-0.0162
+6	-87 m/(s^2)	0.9433	badminton	golf	1.0174	992	707	289	0.8593 mph	-149	Lise	0.3979
+1	811 m/(s^2)	0.7656	volleyball	football	0.4029	379	746	1170	0.4355 mph	1074	Lise	0.5678
+0	130 m/(s^2)	0.2174	ice hockey	tennis, motor sports	0.7758	590	819	625	1.0364 mph	414	Sam	0.0082
+5	956 m/(s^2)	0.4399	motor sports	soccer, boxing	0.4533	814	64	386	0.611 mph	298	Fabrice	0.3328
+1	872 m/(s^2)	0.8779	volleyball	BADMINTON	0.5321	309	676	947	0.8926 mph	1020	Lise	0.8246
+1	n/a	0.776	volleyball	badminton	0.7297	99	730	1074	0.8829 mph	932	Lise	0.7808
+5	1102 m/(s^2)	0.5816	boxing	ICE HOCKEY	0.1381	413	246	269	0.4829 mph	254	Fabrice	0.3041
+4	742 m/(s^2)	0.5832	soccer	RUNNING	0.2768	115	257	698	0.3177 mph	374	Tony	0.1198
+5		0.517	motor sports	boxing, ice hockey	0.1808	297	219	299	0.2315 mph	296	Fabrice	0.4758
+3	497 m/(s^2)	-0.089	baseball	baseball	0.5088	-3	28	349	0.2438 mph	1030	Michael	0.7714
+4	326 m/(s^2)	0.7878	soccer	RUNNING	0.186	295	231	583	0.4172 mph	873	tony	0.2481
+3	782 m/(s^2)	0.081	baseball	baseball	0.4149	47	144	233	0.285 mph	890	Andrew	0.8787
+6	93 m/(s^2)	1.0098	running	golf	0.8903	1002	720	217	0.3618 mph	272	Inan	0.4347
+2	228 m/(s^2)	0.4543	basketball	track & field	0.7711	969	998	684	-0.1806 mph	491	Reilly	0.976
+5	826 m/(s^2)	0.7211	boxing	soccer	0.3929	643	379	484	0.5581 mph	389	Fabrice	0.3331
+5	768 m/(s^2)	0.6333	motor sports	soccer, ice hockey	0.3318	706	309	525	0.4377 mph	269	Fabrice	0.2689
+5	1117 m/(s^2)	0.6166	motor sports	ice hockey, boxing	0.3167	697	201	172	0.532 mph	300	Fabrice	0.1986
+0	-2 m/(s^2)	0.1303	ice hockey	motor sports	0.8848	409	894	929	1.1486 mph	359	Vani	0.1841
+1	870 m/(s^2)	0.6392	volleyball	football	0.4995	313	612	1028	0.8334 mph	1204	Lise	0.5431
+0	n/a	0.3036	ice hockey	tennis, motor sports	1.0308	693	782	646	0.9092 mph	421	Sam	0.0777
+3	633 m/(s^2)	-0.0201	baseball	track & field	0.4038	183	24	497	0.1854 mph	672	Eriq	0.8295
+6	130 m/(s^2)	0.9	running	golf	0.5068	691	661	288	0.541 mph	61	Inan	0.3673
+6	344 m/(s^2)	0.7172	badminton	golf	0.7464	955	625	-66	0.2752 mph	14	Inan	0.474
+4	495 m/(s^2)	0.6229	tennis	RUNNING	0.1592	197	322	800	0.3474 mph	610	Tony	0.081
+4	606 m/(s^2)	0.6046	soccer	running	0.2712	192	273	594	0.5076 mph	463	Tony	0.1614
+2	217 m/(s^2)	0.7263	basketball	track & field	0.5813	757	785	828	-0.2533 mph	170	Reilly	0.944
+2	230 m/(s^2)	0.4959	soccer	running	0.4701	741	947	663	0.0109 mph	368	Reilly	0.9146
+6	-39 m/(s^2)	0.8877	running	golf	1.0072	980	573	225	0.6353 mph	-32	Inan	0.5933
+4	643 m/(s^2)	0.5783	soccer	running	0.1012	-15	283	637	0.3079 mph	832	Tony	0.4125
+6	73 m/(s^2)	0.9317	badminton	golf	0.9493	875	665	325	0.6758 mph	-240	Inan	0.3763
+2	578 m/(s^2)	0.2885	football	basketball	0.5219	627	956	602	0.0423 mph	550	Chris	0.7769
+1	963 m/(s^2)	0.7472	volleyball	football	0.4525	326	672	875	0.7154 mph	950	Lise	0.4358
+1	1003 m/(s^2)	0.692	volleyball	running	0.4759	401	501	865	0.7576 mph	1025	Lise	0.713
+0	24 m/(s^2)	0.1982	ice hockey	motor sports	1.0816	481	879	770	0.7319 mph	303	Vani	0.1127
+4	750 m/(s^2)	0.8171	tennis	running	0.3228	216	153	651	0.2338 mph	408	Tony	-0.1103
+1	830 m/(s^2)	0.8418	basketball	badminton	0.6126	-89	498	1138	0.744 mph	1057	Lise	0.8165
+5	854 m/(s^2)	0.5569	boxing	boxing	0.1787	481	196	421	0.3869 mph	313	Fabrice	0.2113
+3	639 m/(s^2)	0.1369	baseball	baseball	0.338	-115	-246	148	0.3685 mph	794	Eriq	0.6754
+3	615 m/(s^2)	-0.0125	baseball	baseball	0.4005	262	-84	517	0.2202 mph	715	Michael	0.6405
+2	571 m/(s^2)	0.3852	basketball	running	0.5211	833	661	570	0.2346 mph	438	Chris	0.9737
+5	915 m/(s^2)	0.7029	motor sports	ice hockey, soccer	0.2272	800	233	539	0.5336 mph	560	Fabrice	0.5404
+6	-24 m/(s^2)	0.9616	track & field	golf	0.6094	1094	935	176	0.7545 mph	-66	Inan	0.2918
+5	789 m/(s^2)	0.5816	boxing	golf	0.2785	835	29	357	0.3607 mph	519	Fabrice	0.4977
+3	668 m/(s^2)	0.1396	BASEBALL	BASEBALL	0.4175	9	90	193	0.4004 mph	559	Michael	0.7932
+6	N/A	0.9277	track & field	golf	0.7234	697	529	77	0.7437 mph	-110	Inan	0.34
+0	134 m/(s^2)	0.0585	ice hockey	tennis, volleyball	1.0421	373	992	621	N/A	183	Vani	0.103
+0	153 m/(s^2)	0.2789	ice hockey	football	0.6706	168	1059	680	1.0249 mph	-87	Vani	0.1849
+2	312 m/(s^2)	0.4076	basketball	track & field	0.62	933	1045	854	0.1034 mph	137	Chris	0.909
+5	845 m/(s^2)	0.538	boxing	soccer	0.6257	693	391	503	0.372 mph	334	Fabrice	0.3666
+2	296 m/(s^2)	0.2361	football	basketball	0.6117	813	989	390	-0.0033 mph	432	Reilly	1.0259
+3	611 m/(s^2)	0.1167	baseball	baseball	0.2593	153	-11	167	0.1306 mph	679	Andrew	0.7884
+4	319 m/(s^2)	0.6644	tennis	running	-0.075	142	364	686	0.3958 mph	662	Tony	0.2537
+3	693 m/(s^2)	0.0448	baseball	baseball	0.2551	-95	-96	265	0.2392 mph	719	Andrew	0.5811
+5	747 m/(s^2)	0.5263	motor sports	golf	0.1606	425	134	372	0.5728 mph	258	Fabrice	0.4656
+3	872 m/(s^2)	-0.0174	baseball	baseball	0.5203	-4	97	320	0.3944 mph	931	Andrew	0.9669
+4	378 m/(s^2)	0.6453	basketball	running	0.0306	47	425	776	0.3929 mph	660	Tony	0.0553
+1	697 m/(s^2)	0.8562	volleyball	football	0.5255	146	560	1084	0.7105 mph	975	Lise	0.7444
+4	661 m/(s^2)	0.7231	tennis	running	0.1536	187	390	520	0.1268 mph	903	Inan	0.1511
+6	-13 m/(s^2)	0.9632	golf	golf	0.7884	827	803	299	0.6515 mph	-89	Inan	0.4555
+5	947 m/(s^2)	0.4125	boxing	boxing, soccer	0.4517	880	86	453	0.5067 mph	381	Fabrice	0.3726
+6	57 m/(s^2)	0.8822	badminton	baseball	0.952	1322	752	NULL	0.5148 mph	92	Inan	0.6695
+0	39 m/(s^2)	0.2335	ice hockey	motor sports, volleyball	1.0402	556	782	892	1.0311 mph	142	Vani	0.1513
+2	364 m/(s^2)	0.2082	football	basketball	0.6397	790	993	618	-0.1051 mph	459	Reilly	1.2148
+6	-46 m/(s^2)	1.0752	badminton	golf	0.5024	1000	612	73	0.6627 mph	98	Inan	0.456
+5	940 m/(s^2)	0.6197	boxing	boxing	0.2824	707	296	475	0.4085 mph	378	Fabrice	0.4578
+6	149 m/(s^2)	0.8606	running	golf	0.5814	933	652	-21	0.497 mph	40	Fabrice	0.4038
+0	153 m/(s^2)	0.0472	ice hockey	volleyball, tennis	1.076	335	834	782	0.9638 mph	347	Sam	0.0244
+4	622 m/(s^2)	0.5142	soccer	running	0.008	-184	123	667	0.2787 mph	470	Tony	0.0676
+6	-10 m/(s^2)	1.1387	track & field	golf	0.7828	758	873	116	0.5965 mph	51	Inan	0.4456
+6	305 m/(s^2)	0.9119	baseball	golf	0.7334	1053	675	156	0.7671 mph	71	Inan	0.5645
+2	225 m/(s^2)	0.2635	basketball	golf	0.6555	642	843	618	-0.0364 mph	567	Reilly	1.0496
+3	765 m/(s^2)	-0.039	baseball	baseball	0.3517	175	-28	296	0.5052 mph	796	Andrew	0.775
+1	688 m/(s^2)	0.7547	volleyball	badminton	0.6052	414	701	1081	0.819 mph	1081	Lise	0.5973
+6	25 m/(s^2)	0.8544	golf	golf	0.5377	1038	776	96	0.7695 mph	252	Inan	0.6117
+4	595 m/(s^2)	0.673	tennis	running	0.079	433	359	733	0.3158 mph	565	Tony	0.1234
+2	213 m/(s^2)	0.3584	basketball	basketball	0.668	709	1084	493	-0.0454 mph	550	Reilly	0.8539
+6	94 m/(s^2)	1.0847	track & field	golf	0.7354	825	830	111	0.5826 mph	-117	Fabrice	0.44
+0	398 m/(s^2)	0.5304	ice hockey	motor sports, tennis	0.6725	426	723	955	1.1516 mph	191	Sam	0.1175
+4	503 m/(s^2)	0.8729	soccer	running	0.1174	389	411	593	0.2325 mph	1011	Tony	0.2804
+0	-73 m/(s^2)	0.3103	Ice Hockey	motor sports	1.0469	407	936	696	0.8689 mph	254	Chris	-0.0792
+1	1205 m/(s^2)	0.724	volleyball	football	0.2944	320	570	1044	0.9502 mph	945	Lise	0.535
+1	772 m/(s^2)	0.6437	VOLLEYBALL	badminton	0.481	163	568	896	0.7922 mph	870	Lise	0.7831
+5	718 m/(s^2)	0.5833	boxing	soccer, ice hockey	0.343	671	271	314	0.5895 mph	533	Fabrice	0.4154
+0	248 m/(s^2)	0.2401	ice hockey	tennis	1.2322	611	813	961	1.0561 mph	302	Vani	0.1625
+6	-1 m/(s^2)	1.0512	badminton	golf	0.5659	978	780	5	0.5158 mph	47	Inan	0.4396
+6	-152 m/(s^2)	1.0579	running	golf	0.5238	1283	739	197	0.4556 mph	43	Inan	0.4132
+4	607 m/(s^2)	0.6709	soccer	running	0.3263	61	277	649	0.485 mph	633	Tony	0.2056
+2	378 m/(s^2)	0.4853	football	track & field	0.5772	746	930	691	0.3276 mph	631	Chris	0.7414
+2	72 m/(s^2)	0.4346	basketball	basketball	0.6382	593	833	770	0.0928 mph	861	Chris	0.7695
+6	-146 m/(s^2)	1.0354	None	golf	0.7238	862	712	140	0.6174 mph	-183	Reilly	0.5052
+5	923 m/(s^2)	0.5703	boxing	soccer	0.1591	600	338	390	0.5988 mph	376	Fabrice	0.3696
+1	867 m/(s^2)	0.9718	volleyball	football	0.5231	192	653	935	0.9661 mph	706	Lise	0.605
+2	460 m/(s^2)	0.4642	football	track & field	0.7422	733	833	673	0.1062 mph	652	Reilly	0.8483
+5	795 m/(s^2)	0.4392	boxing	N/A	0.3994	391	236	391	0.5819 mph	117	Fabrice	0.4263
+4	375 m/(s^2)	0.9007	soccer	running	0.1433	180	383	473	0.2389 mph	640	Tony	0.1036
+5	964 m/(s^2)	0.5987	motor sports	boxing	0.2327	716	384	235	0.585 mph	377	Fabrice	0.373
+4	404 m/(s^2)	0.7605	soccer	running	0.3194	278	339	693	0.0113 mph	522	Tony	0.1868
+2	279 m/(s^2)	0.2242	football	baseball	None	469	1083	551	0.1454 mph	585	Chris	0.7214
+4	505 m/(s^2)	0.6768	tennis	running	0.0545	298	353	728	0.4579 mph	?	Tony	0.0993
+2	349 m/(s^2)	0.2648	basketball	basketball	0.5315	954	882	258	0.1083 mph	545	Reilly	0.7758
+3	684 m/(s^2)	0.1009	baseball	baseball	0.4607	225	107	41	0.2595 mph	466	Vani	0.7701
+2	517 m/(s^2)	0.4099	football	track & field	0.5329	643	1107	397	-0.0027 mph	660	Reilly	1.0412
+0	117 m/(s^2)	0.2541	ice hockey	motor sports, tennis	NULL	414	882	825	1.1782 mph	402	Vani	0.175
+6	-53 m/(s^2)	1.0537	track & field	golf	0.9093	1132	557	308	0.6618 mph	-362	Tony	0.6965
+3	755 m/(s^2)	-0.0375	baseball	baseball	0.5208	5	74	122	0.2983 mph	733	Eriq	0.4765
+3	732 m/(s^2)	0.0053	baseball	baseball	0.3649	-67	154	591	0.3646 mph	1129	Andrew	0.8307
+0	140 m/(s^2)	0.2853	ice hockey	tennis, motor sports	1.0621	320	1007	710	1.2689 mph	297	Sam	0.0462
+0	137 m/(s^2)	0.4307	ICE HOCKEY	volleyball	1.1226	464	799	658	1.0243 mph	194	Sam	-0.2963
+5	844 m/(s^2)	0.5982	motor sports	ice hockey	0.1178	630	354	585	0.5129 mph	350	Fabrice	0.6301
+5	665 m/(s^2)	0.6727	motor sports	boxing	0.0972	650	347	189	0.5305 mph	343	Fabrice	0.5837
+1	841 m/(s^2)	0.7478	volleyball	badminton	0.6727	547	510	943	0.7239 mph	881	LISE	0.6199
+1	815 m/(s^2)	0.9422	volleyball	badminton	0.4878	286	557	1004	0.7701 mph	884	Lise	0.6826
+5	891 m/(s^2)	0.5789	boxing	boxing, ice hockey	0.3567	720	179	352	0.593 mph	698	Inan	0.3755
+4	510 m/(s^2)	0.7224	soccer	running	0.1088	141	330	735	0.3448 mph	695	Inan	0.1005
+0	73 m/(s^2)	0.1843	ice hockey	tennis, motor sports	1.0376	355	1033	811	1.0696 mph	222	Vani	0.0515
+4	385 m/(s^2)	0.6706	tennis	running	0.1466	276	196	469	0.2823 mph	625	Tony	0.0955
+4	742 m/(s^2)	0.8467	soccer	running	0.0877	280	299	575	0.267 mph	660	Tony	0.4425
+1	822 m/(s^2)	0.9802	volleyball	football	0.3417	465	731	786	0.6183 mph	1016	Lise	0.6489
+0	179 m/(s^2)	0.5739	ice hockey	volleyball, tennis	0.9491	583	925	843	1.0252 mph	200	Sam	-0.1446
+3	708 m/(s^2)	0.0986	baseball	baseball	0.4094	-166	61	302	0.3932 mph	595	Eriq	0.7073
+0	231 m/(s^2)	0.1084	ice hockey	motor sports	0.7639	546	890	649	1.111 mph	195	Vani	-0.114
+6	53 m/(s^2)	1.0257	running	golf	0.8271	962	843	167	0.6272 mph	103	Inan	0.3634
+5	801 m/(s^2)	0.2358	boxing	soccer, ice hockey	0.2157	669	293	638	0.4883 mph	476	Fabrice	0.1641
+0	136 m/(s^2)	0.2283	ice hockey	volleyball, motor sports	0.7608	377	835	896	0.8477 mph	256	Vani	0.0729
+4	556 m/(s^2)	0.6889	soccer	running	0.2159	413	449	858	0.3412 mph	505	Tony	0.3073
+0	NULL	0.1505	ice hockey	tennis	0.783	378	826	599	0.965 mph	251	Vani	-0.1567
+6	-44 m/(s^2)	1.0291	running	golf	0.6607	890	799	33	0.5054 mph	17		0.5222
+2	359 m/(s^2)	0.4896	football	basketball	0.6025	746	948	737	0.0186 mph	619	Reilly	1.1249
+2	155 m/(s^2)	0.3651	basketball	track & field	0.4945	786	806	759	-0.0699 mph	485	Lise	0.8945
+0	289 m/(s^2)	0.1014	ICE HOCKEY	football	0.8027	318	771	701	1.1549 mph	138	Sam	-0.0668
+6	80 m/(s^2)	0.9545	badminton	golf	0.9412	955	654	170	0.6295 mph	16	Inan	0.5406
+0	140 m/(s^2)	0.4805	ice hockey	motor sports	0.8613	625	870	898	0.9296 mph	105	Andrew	0.1827
+6	-201 m/(s^2)	0.9418	running	golf	0.7585	1206	701	43	0.6351 mph	116	Inan	0.4834
+3	715 m/(s^2)	0.2055	baseball	baseball	0.2839	215	-10	334	0.0146 mph	747	Eriq	0.8909
+5	886 m/(s^2)	0.1485	motor sports	soccer	0.1575	981	136	254	0.4528 mph	301	Fabrice	0.3104
+6	73 m/(s^2)	0.9298	golf	golf	0.6968	1011	704	380	0.4534 mph	54	Inan	0.4564
+0	176 m/(s^2)	0.4444	ice hockey	motor sports, tennis	1.1378	420	842	841	0.7678 mph	329	Vani	-0.1014
+5	873 m/(s^2)	0.5079	motor sports	ice hockey, boxing	0.0491	680	344	390	0.4308 mph	433	Fabrice	0.6334
+4	703 m/(s^2)	0.6035	tennis	football	0.1527	303	329	759	0.3701 mph	385	Tony	0.176
+2	171 m/(s^2)	0.6686	football	track & field	0.6005	896	1023	685	-0.1109 mph	308	Chris	1.0438
+5	802 m/(s^2)	0.529	motor sports	ice hockey, boxing	0.229	915	236	348	0.5483 mph	356	Fabrice	0.5253
+6	83 m/(s^2)	0.9115	badminton	golf	0.6711	1092	681	269	0.5999 mph	54	Inan	0.6032
+2	441 m/(s^2)	0.4776	football	basketball	0.7844	535	795	646	0.0399 mph	458	Chris	0.8367
+3	802 m/(s^2)	0.1555	baseball	Baseball	0.4786	50	-8	362	0.4096 mph	427	Eriq	0.6746
+3	845 m/(s^2)	0.1962	baseball	baseball	0.3508	15	26	387	0.4647 mph	892	Eriq	0.9441
+2	360 m/(s^2)	0.2733	football	track & field	0.6583	726	772	379	0.0846 mph	561	Reilly	0.7728
+1	890 m/(s^2)	0.7817	volleyball	football	n/a	324	444	934	0.53 mph	945	Lise	0.5748
+2	192 m/(s^2)	0.241	basketball	basketball	0.5794	856	1050	517	0.0979 mph	431	REILLY	0.913
+2	333 m/(s^2)	0.7167	football	basketball	0.5907	717	993	666	0.2027 mph	501	Inan	0.8936
+5	972 m/(s^2)	0.6714	boxing	ice hockey	0.2871	514	11	344	0.4323 mph	335	Fabrice	0.442
+3	939 m/(s^2)	0.1195	baseball	baseball	0.2977	76	-117	251	0.4677 mph	912	Michael	0.7003
+1	899 m/(s^2)	1.0087	volleyball	badminton	0.6095	279	368	887	0.8395 mph	887	Lise	0.5865
+2	315 m/(s^2)	0.4839	basketball	boxing, ice hockey	0.4685	757	1055	507	-0.0697 mph	659	Reilly	0.7564
+6	209 m/(s^2)	0.9627	badminton	golf	0.7181	1214	645	267	0.6228 mph	112	Reilly	0.5125
+6	128 m/(s^2)	0.6313	badminton	golf	0.7507	1124	819	325	0.5555 mph	164	Inan	0.4844
+4	371 m/(s^2)	0.5078	?	running	0.1555	123	314	510	0.4416 mph	656	Tony	0.227
+0	69 m/(s^2)	0.2938	ice hockey	motor sports, tennis	0.8499	148	795	800	0.6049 mph	332	Vani	0.0417
+6	134 m/(s^2)	0.6881	badminton	golf	0.5506	821	649	350	0.5841 mph	349	Inan	0.383
+4	228 m/(s^2)	0.669	tennis	running	0.1785	420	380	679	0.2445 mph	409	Tony	0.1774
+5	n/a	0.5805	motor sports	ICE HOCKEY	0.1471	534	57	269	0.6181 mph	408	Fabrice	0.5094
+1	943 m/(s^2)	0.7281	volleyball	football	0.4871	443	519	980	0.9677 mph	990	Lise	0.663
+2	267 m/(s^2)	0.591	basketball	BASKETBALL	0.7205	873	1126	682	0.0862 mph	444	Michael	0.9957
+4	901 m/(s^2)	0.6381	soccer	track & field	-0.024	108	333	603	0.3668 mph	700	Tony	0.2669
+6	-4 m/(s^2)		badminton	golf	0.7456	822	625	115	0.6161 mph	105	Inan	0.6118
+0	165 m/(s^2)	0.2161	ice hockey	baseball	0.7851	586	987	874	0.9609 mph	258	Vani	0.1252
+3	618 m/(s^2)	0.0218	baseball	baseball	0.5105	-43	-163	315	0.4941 mph	950	Eriq	0.9114
+4	513 m/(s^2)	0.7801	tennis	running	0.1654	126	364	806	0.479 mph	639	n/a	0.1307
+1	839 m/(s^2)	0.8118	volleyball	badminton	0.2782	408	541	960	0.6273 mph	846	Lise	0.7574
+4	None	0.5615	SOCCER	running	0.0806	264	411	534	0.3028 mph	945	Tony	0.037
+1	792 m/(s^2)	0.7756	volleyball	badminton	0.433	109	None	922	0.6172 mph	877	Lise	0.5105
+2	431 m/(s^2)	0.3569	football	basketball	0.7536	815	912	477	-0.2256 mph	520	Reilly	0.8053
+1	993 m/(s^2)	0.7358	volleyball	badminton	0.6457	147	613	900	0.8015 mph	894	Lise	0.7627
+5	810 m/(s^2)	0.6419	boxing	ice hockey, soccer	0.342	748	142	315	0.3594 mph	469	Fabrice	0.2685
+0	-21 m/(s^2)	-0.0885	ice hockey	motor sports	0.8127	477	603	723	1.0286 mph	463	Vani	0.1337
+3	603 m/(s^2)	0.2166	baseball	baseball	0.5211	-19	69	73	0.1859 mph	784	Eriq	0.5979
+4	483 m/(s^2)	0.7472	tennis	running	0.189	404	159	557	0.1399 mph	551	Tony	-0.0035
+6	92 m/(s^2)	1.2231	badminton	golf	0.7145	936	474	24	0.274 mph	-52	Inan	0.5479
+3	583 m/(s^2)	0.0354	baseball	baseball	0.2785	-132	168	307	0.2847 mph	821	Michael	0.7727
+0	248 m/(s^2)	0.2308	ice hockey	volleyball	0.8604	618	937	771	1.1041 mph	159	Sam	0.0386
+1	737 m/(s^2)	0.9572	volleyball	running	0.5797	333	517	1011	0.8272 mph	592	Tony	0.9106
+0	168 m/(s^2)	0.3125	ice hockey	motor sports, volleyball	1.1343	585	951	624	0.9425 mph	405	Sam	-0.054
+0	78 m/(s^2)	0.0755	ice hockey	tennis, volleyball	1.0928	775	851	747	0.7289 mph	211	Sam	0.0797
+0	157 m/(s^2)	0.1707	ice hockey	motor sports	0.9087	487	780	902	0.7789 mph	344	Vani	-0.2406
+1	893 m/(s^2)	1.0156	volleyball	football	0.5259	382	559	834	0.5914 mph	810	Lise	0.5515
+5	965 m/(s^2)	0.6761	boxing	ice hockey	0.2486	774	243	443	0.4247 mph	499	Fabrice	0.3591
+0	408 m/(s^2)	0.0034	ice hockey	tennis	0.998	514	737	1001	0.9971 mph	247	Sam	0.2478
+0	139 m/(s^2)	0.1778	ice hockey	motor sports	0.8808	328	869	1014	1.0889 mph	402	Inan	0.0193
+2	383 m/(s^2)	0.4925	football	track & field	0.6575	1251	1000	661	-0.0727 mph	326	Reilly	0.8192
+4	627 m/(s^2)	0.8138	tennis	running	0.0652	300	323	686	0.2522 mph	843	Tony	0.1994
+3	736 m/(s^2)	0.1408	baseball	baseball	0.2999	-145	128	281	0.53 mph	852	Michael	0.7085
+5	936 m/(s^2)	0.5983	boxing	boxing, soccer	0.2893	729	99	348	0.2616 mph	250	fabrice	0.5658
+5	932 m/(s^2)	0.6535	boxing	soccer, ice hockey	0.2653	541	255	373	0.6581 mph	288	None	0.4114
+1	588 m/(s^2)	0.4212	volleyball	football	0.6402	488	506	624	0.9588 mph	696	Lise	0.6996
+0	122 m/(s^2)	0.1274	ice hockey	volleyball	0.8461	399	759	None	1.1267 mph	201	Vani	-0.0102
+4	639 m/(s^2)	0.8132	tennis	running	0.1072	235	251	897	0.1675 mph	717	Tony	0.257
+6	-75 m/(s^2)	0.757	badminton	golf	0.7056	909	819	99	0.6463 mph	-420	Inan	0.403
+6	148 m/(s^2)	0.8043	golf	golf	0.9489	927	448	238	0.7455 mph	-65	Inan	0.3575
+3	712 m/(s^2)	-0.0833	baseball	baseball	0.1841	62	-9	304	0.288 mph	547	Andrew	0.6285
+2	489 m/(s^2)	0.5841	Basketball	basketball	0.63	730	975	604	0.111 mph	549	Reilly	0.9121
+0	168 m/(s^2)	0.3173	ice hockey	tennis	0.924	590	843	774	1.073 mph	419	Vani	0.0388
+1	818 m/(s^2)	0.6205	volleyball	badminton	0.416	263	618	1016	0.8686 mph	884	Lise	0.6899
+0	80 m/(s^2)	0.2302	ice hockey	volleyball	0.9671	602	912	884	1.2254 mph	296	Vani	-0.0539
+2	386 m/(s^2)	0.394	football	basketball	0.3331	881	970	544	0.1829 mph	406	Lise	0.7108
+2	128 m/(s^2)	0.493	basketball	basketball	0.8186	980	922	488	-0.0088 mph	387	Chris	0.8604
+2	309 m/(s^2)	0.1702	basketball	basketball	0.3343	722	846	587	0.0671 mph	619	Reilly	0.8798
+6	135 m/(s^2)	1.091	track & field	golf	0.9254	684	763	94	0.4491 mph	30	Inan	0.2844
+3	585 m/(s^2)	0.0297	baseball	baseball	0.42	-23	27	312	0.2419 mph	898	Eriq	0.687
+2	149 m/(s^2)	0.2718	football	basketball	0.5658	n/a	1040	699	-0.029 mph	612	Reilly	0.7386
+1	805 m/(s^2)	0.6743	volleyball	football	0.579	5	455	1075	0.997 mph	713	Lise	0.7864
+4	458 m/(s^2)	0.6968	soccer	running	0.0498	None	185	714	0.0914 mph	476	Tony	0.1433
+3	716 m/(s^2)	-0.0272	baseball	baseball	0.2919	-93	-104	127	0.4231 mph	489	Eriq	0.8851
+2	349 m/(s^2)	0.4406	basketball	track & field	0.5806	938	838	1009	-0.0461 mph	607	Vani	1.0837
+0	-42 m/(s^2)	0.3528	ice hockey	volleyball, motor sports	0.8883	569	953	726	0.9758 mph	101	Vani	-0.0078
+4	576 m/(s^2)	0.6119	soccer	running	0.1509	87	177	568	0.5798 mph	589	Fabrice	0.3349
+4	522 m/(s^2)	0.562	SOCCER	running	-0.0675	47	479	674	0.0764 mph	769	Tony	0.2572
+2	454 m/(s^2)	0.4866	football	basketball	0.6058	599	813	780	-0.0289 mph	528	Reilly	0.8251
+3	870 m/(s^2)	0.096	baseball	baseball	0.4288	-97	236	333	0.1648 mph	672	Andrew	0.838
+0	-67 m/(s^2)	0.4171	ice hockey	tennis	1.0004	334	849	796	1.01 mph	-219	Sam	0.1029
+4	608 m/(s^2)	0.7014	soccer	running	0.4574	252	310	838	0.0083 mph	560	Tony	0.0456
+2	336 m/(s^2)	0.4717	basketball	basketball	0.6965	950	817	296	0.0151 mph	?	Reilly	0.9816
+4	580 m/(s^2)	0.6092	tennis	running	0.2799	35	277	586	0.3651 mph	567	Tony	0.1319
+0	227 m/(s^2)	0.254	ice hockey	volleyball	0.8918	668	850	778	0.7982 mph	-159	Sam	-0.0666
+1	780 m/(s^2)	0.9144	volleyball	football	0.5443	393	524	936	0.7932 mph	798	Lise	0.5761
+6	-45 m/(s^2)	1.0114	running	golf	0.7138	982	807	60	0.7296 mph	-193	Inan	0.4413
+2	377 m/(s^2)	0.5208	basketball	basketball	0.849	914	997	809	0.0136 mph	565	Chris	0.8018
+5	853 m/(s^2)	0.6261	boxing	soccer	0.2018	568	94	360	0.3668 mph	348	Michael	0.149
+5	643 m/(s^2)	0.6042	motor sports	boxing, soccer	0.2063	581	199	338	0.5781 mph	445	Fabrice	0.3304
+3	804 m/(s^2)	0.0672	baseball	baseball	0.4299	21	95	268	?	846	Andrew	0.7242
+0	165 m/(s^2)	0.2468	ice hockey	motor sports, tennis	0.9888	787	809	901	1.2452 mph	134	sam	-0.0087
+2	259 m/(s^2)	0.627	basketball	running	0.532	507	920	571	0.1772 mph	612	Reilly	0.9587
+5	732 m/(s^2)	0.5494	boxing	ice hockey	0.1199	545	112	417	0.4087 mph	670	Fabrice	0.4546
+3	517 m/(s^2)	0.2077	baseball	baseball	0.4289	334	215	307	0.2773 mph	705	Michael	0.6582
+6	-147 m/(s^2)	0.8667	running	golf	0.8523	1059	726	121	0.6077 mph	100	Inan	0.4415
+2	445 m/(s^2)	0.3739	football	track & field	0.7154	1177	929	551	-0.0506 mph	331	Chris	0.9639
+3	732 m/(s^2)	-0.1362	baseball	baseball	0.5521	61	90	419	0.2194 mph	885	Eriq	0.8614
+0	147 m/(s^2)	0.2925	ice hockey	volleyball, motor sports	1.1172	376	988	694	1.1273 mph	186	Tony	-0.0364
+3	785 m/(s^2)	0.0992	baseball	baseball	0.2743	151	2	282	0.305 mph	788	Andrew	0.8539
+6	-105 m/(s^2)	1.0563	track & field	golf	0.5747	979	653	-5	0.6608 mph	178	Inan	0.2487
+4	364 m/(s^2)	0.5693	tennis	running	0.1875	358	285	630	0.1207 mph	646	Tony	0.0101
+1	856 m/(s^2)	0.6389	volleyball	badminton	0.5481	305	766	937	0.7166 mph	1035	Lise	0.6929
+3	557 m/(s^2)	0.1397	baseball	baseball	0.3549	-139	173	203	0.384 mph	860	Eriq	0.6755
+4	527 m/(s^2)	0.7754	soccer	running	0.3516	294	183	699	0.5028 mph	522	Tony	0.1579
+0	280 m/(s^2)	0.1785	ice hockey	volleyball, motor sports	1.0298	551	800	895	0.8818 mph		Sam	0.1048
+4	542 m/(s^2)	0.6998	soccer	running	0.0469	47	313	744	0.2733 mph	690	Tony	0.1368
+5	718 m/(s^2)	0.4191	boxing	basketball	0.3763	449	138	360	0.4246 mph	468	Fabrice	0.42
+3	821 m/(s^2)	0.3298	baseball	baseball	0.4242	140	105	266	0.1507 mph	825	Eriq	0.7451
+1	956 m/(s^2)	0.937	track & field	football	0.683	115	410	973	0.5711 mph	971	Lise	0.513
+0	217 m/(s^2)	0.285	ice hockey	soccer, ice hockey	0.7008	202	823	783	1.0854 mph	173	Vani	0.0387
+5	1048 m/(s^2)	0.3488	motor sports	boxing, soccer	0.255	836	345	365	0.3651 mph	628	Fabrice	0.2364
+2	183 m/(s^2)	0.286	football	basketball	0.5925	931	947	724	0.2307 mph	435	Chris	0.9585
+6	-152 m/(s^2)	1.1649	running	golf	0.7079	889	641	307	0.5055 mph	390	Inan	0.3988
+4	463 m/(s^2)	0.713	soccer	running	0.1762	272	381	667	0.239 mph	817	Tony	0.066
+0	150 m/(s^2)	0.3302	ice hockey	tennis	0.9077	695	977	776	0.9158 mph	169	Vani	0.0617
+6	175 m/(s^2)	0.9592	running	golf	0.65	1059	637	172	0.5405 mph	-13	Inan	0.3347
+1	703 m/(s^2)	0.6084	volleyball	football	0.5597	507	517	1079	0.786 mph	916	Lise	0.7284
+1	621 m/(s^2)	0.7979	volleyball	badminton	0.6899	387	413	1119	0.8081 mph	1028	Lise	0.6036
+5	1087 m/(s^2)	0.6855	boxing	ice hockey, boxing	0.2955	830	72	191	0.2183 mph	512	Fabrice	0.5977
+2	181 m/(s^2)	0.4679	basketball	basketball	0.5216	611	938	585	0.066 mph	357	Reilly	1.1543
+3	869 m/(s^2)	0.1183	baseball	baseball	0.3832	37	173	75	0.1737 mph	797	Eriq	0.9092
+1	759 m/(s^2)	0.8322	volleyball	badminton	0.6863	108	708	1243	0.7046 mph	696	Lise	0.6269
+0	92 m/(s^2)	0.2949	ice hockey	volleyball	0.898	407	800	719	0.9631 mph	324	Vani	-0.0463
+6	85 m/(s^2)	0.8046	GOLF	golf	0.7805	1287	694	-61	0.4095 mph	22	Inan	0.406
+4	554 m/(s^2)	0.8298	tennis	running	N/A	288	342	546	0.4167 mph	690	Tony	0.3475
+3	671 m/(s^2)	0.039	baseball	baseball	0.4172	280	50	315	0.2341 mph	711	Andrew	0.7989
+0	226 m/(s^2)	0.3047	ice hockey	Motor Sports, Tennis	0.8773	428	925	866	0.9789 mph	87	Vani	-0.033
+2	250 m/(s^2)	N/A	football	track & field	0.5348	792	834	442	0.0452 mph	397	Reilly	0.92
+3	876 m/(s^2)	-0.0295	baseball	baseball	0.4607	146	-82	82	0.1516 mph	855	Eriq	0.7507
+1	791 m/(s^2)	0.7582	volleyball	badminton	0.5966	125	477	884	0.7392 mph	1026	Lise	0.5995
+0	-2 m/(s^2)	0.3203	ICE HOCKEY	volleyball	0.7592	649	769	859	1.06 mph	233	Sam	-0.0267
+6	56 m/(s^2)	1.0195	track & field	golf	0.6884	978	504	357	0.3927 mph	-187	Inan	0.4832
+1	793 m/(s^2)	0.9757	volleyball	football	0.4695	240	552	785	0.9674 mph	856	Lise	0.5811
+3	648 m/(s^2)	-0.0197	baseball	baseball	0.3075	-6	136	214	0.3433 mph	705	Michael	0.6772
+0	251 m/(s^2)	0.3267	ICE HOCKEY	motor sports, tennis	0.8495	387	710	748	0.973 mph	211	sam	-0.0797
+4	612 m/(s^2)	0.5313	soccer	running	0.0032	117	360	855	0.2115 mph	639	Tony	0.0995
+6	29 m/(s^2)	0.889	badminton	golf	0.7025	1028	665	63	0.7149 mph	-174	Inan	0.5695
+0	259 m/(s^2)	0.3433	ice hockey	motor sports, tennis	1.0495	371	776	717	1.1155 mph	155	Sam	-0.0394
+3	757 m/(s^2)	0.1257	baseball	baseball	0.3444	288	85	173	0.2552 mph	966	Inan	0.7964
+0	NULL	0.3138	ice hockey	tennis	0.7654	583	683	530	0.9282 mph	47	Vani	0.0754
+3	764 m/(s^2)	0.1992	baseball	baseball	0.2611	137	142	145	0.2557 mph	856	Andrew	0.6144
+1	1118 m/(s^2)	0.7339	volleyball	football	0.6277	102	627	784	1.1675 mph	1094	Lise	0.6259
+1	826 m/(s^2)	0.8317	volleyball	football	0.6497	235	473	959	0.7298 mph	729	Lise	0.6765
+2	83 m/(s^2)	0.4545	basketball	basketball	0.4769	915	1049	545	0.1576 mph	651	Reilly	0.8522
+1	637 m/(s^2)	0.7842	volleyball	running	0.581	380	614	897	0.6664 mph	881	Tony	0.7733
+0	20 m/(s^2)	0.0704	ice hockey	motor sports, tennis	1.0021	529	715	797	0.9749 mph	214	Sam	-0.0879
+4	384 m/(s^2)	0.8505	soccer	running	0.1889	211	150	583	0.0031 mph	691	Tony	0.2572
+2	343 m/(s^2)	0.5572	basketball	basketball	0.6071	810	981	814	0.0086 mph	660	Reilly	0.9092
+0	-19 m/(s^2)	0.2721	ice hockey	volleyball, tennis	0.8366	391	726	831	1.0156 mph	307	Vani	-0.1555
+4	514 m/(s^2)	0.5756	tennis	None	-0.0582	170	266	619	0.4317 mph	623	Tony	0.0644
+5	748 m/(s^2)	0.7573	motor sports	soccer, boxing	0.1279	934	177	606	0.6044 mph	359	Fabrice	0.6108
+6	-52 m/(s^2)	1.0446	track & field	golf	0.6955	1000	802	-33	0.5682 mph	107	Inan	0.5425
+5	758 m/(s^2)	0.4562	motor sports	boxing, ice hockey	0.0517	813	431	539	0.6019 mph	452	Fabrice	0.5737
+3	809 m/(s^2)	-0.0986	baseball	baseball	0.3409	-162	32	269	0.2752 mph	714	Eriq	0.716
+2	303 m/(s^2)	0.3885	basketball	basketball	0.6298	833	961	670	0.3418 mph	532	Chris	0.8617
+5	915 m/(s^2)	0.4774	motor sports	boxing, soccer	0.0731	730	230	288	0.3762 mph	355	Fabrice	0.3908
+0	-12 m/(s^2)	0.1742	volleyball	volleyball	0.8596	399	820	805	1.1048 mph	294	fabrice	-0.0735
+3	801 m/(s^2)	0.0845	baseball	baseball	0.458	77	58	158	0.0575 mph	808	Eriq	0.7596
+1	869 m/(s^2)	0.8759	volleyball	football	0.46	276	525	1019	1.0667 mph	778	Inan	0.751
+0	127 m/(s^2)	0.0743	ice hockey	boxing	1.1748	462	NULL	673	1.072 mph	181	Sam	0.0197
+6	156 m/(s^2)	1.0519	golf	golf	0.6739	957	756	89	0.6162 mph	-113	Inan	0.3833
+3	783 m/(s^2)	-0.0381	baseball	baseball	0.4999	-67	145	347	0.3285 mph	808	Fabrice	0.8267
+3	589 m/(s^2)	0.2173	baseball	baseball	0.122	33	110	318	0.2996 mph	703	Eriq	?
+0	497 m/(s^2)	0.3176	ice hockey	volleyball	1.1011	505	872	853	0.9584 mph	320	Vani	0.1218
+3	921 m/(s^2)	0.0359	baseball	BASEBALL	0.4267	91	-121	584	0.4424 mph	783	Andrew	0.7772
+0	166 m/(s^2)	0.1309	ice hockey	motor sports	0.9702	416	907	920	0.9027 mph	331	Sam	-0.0714
+4	458 m/(s^2)	0.5913	soccer	running	0.1245	190	357	863	0.3487 mph	719	Tony	0.0903
+6	None	0.9531	golf	golf	0.3803	945	728	343	0.4673 mph	30	Inan	0.5423
+0	238 m/(s^2)	0.1826	ice hockey	motor sports, tennis	0.6933	175	811	951	0.9675 mph	170	Sam	-0.0086
+0	126 m/(s^2)	0.2719	ice hockey	tennis	1.0348	657	778	868	1.0587 mph	245	Sam	0.047
+2	220 m/(s^2)	0.507	football	basketball	0.5862	557	1002	507	-0.0032 mph	593	Chris	0.9572
+0	129 m/(s^2)	0.2496	ice hockey	tennis, motor sports	1.0838	418	928	781	0.9822 mph	345	Sam	0.0787
+3	551 m/(s^2)	0.1262	baseball	baseball	0.302	-62	121	328	0.1538 mph	642	Eriq	0.5691
+2	86 m/(s^2)	0.3616	football	track & field	0.8684	695	889	529	0.1753 mph	520	Reilly	0.9438
+3	738 m/(s^2)	-0.0027	baseball	basketball	0.3311	5	-74	267	0.2601 mph	894	Eriq	0.4881
+3	623 m/(s^2)	0.0328	baseball	baseball	0.3366	-132	67	359	0.2328 mph	566	Michael	0.8112
+2	482 m/(s^2)	0.4508	football	BASKETBALL	0.4057	680	779	703	0.208 mph	491	Reilly	0.9292
+4	624 m/(s^2)	0.616	tennis	running	-0.1193	228	278	946	0.381 mph	675	Tony	0.1998
+3	723 m/(s^2)	0.0937	baseball	baseball	0.4889	-47	19	471	0.3585 mph	823	Michael	0.853
+1	945 m/(s^2)	0.7	volleyball	badminton	0.4507	337	555	1155	0.7835 mph	833	Lise	0.8395
+1	799 m/(s^2)	0.724	volleyball	football	0.4708	467	676	1019	0.8179 mph	1009	Lise	0.6624
+6	-190 m/(s^2)	1.0802	track & field	tennis	0.8641	989	633	-49	0.5699 mph	43	Inan	0.4632
+5	978 m/(s^2)	0.631	boxing	soccer	0.0797	580	207	434	0.2788 mph	510	Fabrice	0.6683
+4	442 m/(s^2)	0.6676	soccer	running	0.0466	170	157	490	0.0941 mph	615	Tony	0.1288
+6	57 m/(s^2)	0.9929	badminton	golf	0.9198	990	642	196	0.4867 mph	27	Fabrice	0.5594
+1	864 m/(s^2)	0.852	volleyball	badminton	0.4075	145	484	1021	0.677 mph	1079	?	0.6072
+5	789 m/(s^2)	0.4367	boxing	ice hockey, boxing	0.3698	739	214	353	0.6741 mph	470	Fabrice	0.4211
+1	765 m/(s^2)	0.7625	volleyball	badminton	0.5269	323	434	1017	0.8843 mph	879	Lise	0.8136
+0	-92 m/(s^2)	0.3095	ice hockey	tennis	0.7965	205	736	816	0.8772 mph	354	Sam	-0.1877
+5	900 m/(s^2)	0.5334	boxing	boxing	0.3027	502	221	351	0.3908 mph	604	Fabrice	0.4499
+0	170 m/(s^2)	0.228	ice hockey	Motor Sports, Tennis	0.9305	537	893	747	0.8471 mph	287	Vani	-0.0429
+4	628 m/(s^2)	0.5118	tennis	BASEBALL	0.204	34	463	666	0.247 mph	461	Tony	0.1663
+1	926 m/(s^2)	0.809	volleyball	badminton	0.5926	75	545	870	0.8289 mph	1054	Lise	0.4827
+5	1070 m/(s^2)	0.8105	motor sports	boxing, ice hockey	0.1138	598	131	438	0.3635 mph	677	Fabrice	0.4322
+1	939 m/(s^2)	0.5728	volleyball	badminton	0.3893	310	527	1176	0.9783 mph	779	Lise	0.6314
+1	908 m/(s^2)	0.9825	volleyball	volleyball, tennis	0.5984	362	520	1010	0.7023 mph	641	Lise	0.4582
+4	331 m/(s^2)	0.7325	soccer	running	0.1994	190	219	546	0.2726 mph	762	Tony	0.1822
+2	495 m/(s^2)	0.4767	football	basketball	0.4637	673	1045	599	0.0879 mph	553	Vani	1.0051
+0	62 m/(s^2)	0.3908	ice hockey	tennis, motor sports	1.1181	435	787	711	1.0086 mph	155	Sam	0.0848
+3	776 m/(s^2)	0.0867	baseball	baseball	0.4785	25	-79	188	0.3912 mph	662	Eriq	0.8861
+2	417 m/(s^2)	0.3448	baseball	track & field	0.4797	655	1025	547	-0.138 mph	519	Reilly	1.0445
+1	905 m/(s^2)	0.7691	volleyball	badminton	0.381	249	414	912	0.5143 mph	1151	Lise	0.694
+5	617 m/(s^2)	0.4797	boxing	ice hockey	0.3164	645	419	490	0.5453 mph	417	Fabrice	0.4055
+0	265 m/(s^2)	0.3481	ice hockey	football	1.2121	598	821	735	1.1192 mph	203	Vani	-0.0517
+4	581 m/(s^2)	0.5522	soccer	running	0.1963	152		766	0.3658 mph	608	None	0.1349
+2	408 m/(s^2)	0.2134	football	track & field	0.6322	1200	862	750	-0.0247 mph	725	Chris	0.8494
+2	363 m/(s^2)	0.5427	football	track & field	0.6045	855	973	424	-0.0701 mph	594	Inan	0.9544
+4	453 m/(s^2)	0.7094	soccer	running	0.1267	263	425	639	0.4147 mph	589	Tony	-0.0951
+5	829 m/(s^2)	0.6154	motor sports	ice hockey	0.2315	826	319	403	0.393 mph	419	Fabrice	0.4741
+0	65 m/(s^2)	0.0984	ice hockey	tennis, volleyball	1.0398	309	876	789	0.8332 mph	328	Vani	0.0568
+1	473 m/(s^2)	0.6442	volleyball	football	0.5888	246	495	1215	0.5606 mph	1001	Lise	0.4617
+6	90 m/(s^2)	0.9473	running	golf	0.7789	1182	718	108	0.5674 mph	70	Inan	0.4749
+5	944 m/(s^2)	0.656	motor sports	boxing	0.2926	651	293	371	0.4955 mph	357	Fabrice	0.2182
+1	755 m/(s^2)	0.6663	volleyball	badminton	0.5889	419	655	1040	0.842 mph	852	Lise	0.6598
+2	339 m/(s^2)	0.5815	basketball	track & field	0.556	732	971	653	0.0818 mph	384	Chris	1.1179
+1	624 m/(s^2)	0.9051	volleyball	football	0.3817	142	504	823	0.881 mph	928	Lise	0.7027
+2	320 m/(s^2)	0.3691	football	basketball	0.8021	879	972	605	0.0913 mph	399	Chris	1.0134
+0	-73 m/(s^2)	0.145	ice hockey	tennis	1.0498	475	806	708	1.084 mph	332	Michael	-0.0087
+2	104 m/(s^2)	0.4615	basketball	basketball	0.6304	744	933	852	0.0396 mph	531	Inan	0.8946
+6	-30 m/(s^2)	0.9143	track & field	golf	0.8776	617	921	59	0.3578 mph	228	Inan	0.5513
+3	700 m/(s^2)	0.1615	baseball	baseball	0.4749	-177	139		0.4041 mph	945	Andrew	0.7646
+2	337 m/(s^2)	0.3237	football	basketball	0.4098	527	1105	766	0.021 mph	685	Reilly	1.2387
+6	180 m/(s^2)	0.9194	badminton	golf	0.7057	800	773	115	0.7482 mph	-94	Inan	0.5429
+0	205 m/(s^2)	-0.13	Ice Hockey	volleyball	1.0054	459	725	665	1.1239 mph	216	Sam	0.0084
+2	406 m/(s^2)	0.0474	basketball	basketball	0.5975	911	1037	515	0.0958 mph	565	Reilly	0.8137
+2	313 m/(s^2)	0.2495	football	basketball	0.7333	970	897	660	0.2578 mph	484	Chris	1.0379
+0	103 m/(s^2)	0.4237	ice hockey	tennis	1.0239	560	814	1165	1.1355 mph	196	Vani	-0.1413
+3	716 m/(s^2)	-0.2491	baseball	Baseball	0.566	-35	-153	381	0.1054 mph	1015	Eriq	0.8553
+5	987 m/(s^2)	0.6801	motor sports	boxing	0.1448	566	207	370	0.6028 mph	388	fabrice	0.5496
+2	424 m/(s^2)	0.4763	football		0.4918	690	881	652	0.0205 mph	436	Chris	1.1012
+1	940 m/(s^2)	0.899	volleyball	football	0.496	302	646	1059	0.8253 mph	850	Lise	0.8376
+0	28 m/(s^2)	0.1705	ice hockey	tennis	1.0109	553	851	774	0.8948 mph	242	Sam	0.0445
+1	1202 m/(s^2)	0.8715	volleyball	badminton	0.686	312	713	1134	0.8617 mph	832	Lise	0.6173
+2	348 m/(s^2)	0.4888	football	track & field	0.6712	1048	926	291	-0.0987 mph	435	NULL	0.9255
+0	237 m/(s^2)	0.1776	ice hockey	volleyball	1.0168	571	747	711	0.839 mph	201	Vani	-0.0522
+2	492 m/(s^2)	0.292		basketball	0.5163	654	962	516	-0.1721 mph	522	Reilly	0.672
+0	-12 m/(s^2)	0.2492	boxing	volleyball	0.7123	288	756	811	0.7176 mph	58	Sam	-0.0787
+3	821 m/(s^2)	0.0901	baseball	baseball	0.3358	128	-40	223	0.4685 mph	833	Eriq	1.006
+3	421 m/(s^2)	0.003	baseball	badminton	0.2692	-181	129	308	0.3429 mph	n/a	Andrew	0.6843
+2	406 m/(s^2)	0.3177	football	track & field	0.5923	609	913	398	-0.0551 mph	689	Reilly	0.8292
+4	778 m/(s^2)	0.4875	tennis	running	0.1273	286	374	596	0.5423 mph	556	Tony	0.0299
+2	298 m/(s^2)	0.2769	football	basketball	0.5558	860	862	567	-0.2064 mph	379	Reilly	0.8686
+1	929 m/(s^2)	0.888	volleyball	badminton	0.32	410	612	1300	0.7671 mph	896	lise	0.7806
+0	306 m/(s^2)	0.0877	ice hockey	tennis	1.0718	462	910	687	1.1667 mph	217	Vani	0.0093
+0	49 m/(s^2)	0.303	ice hockey	motor sports	1.1082		760	687	0.937 mph	413	Vani	0.1132
+2	259 m/(s^2)	0.4677	football	track & field	0.8389	866	1218	556	-0.1842 mph	555	Reilly	0.8876
+4	503 m/(s^2)	0.6243	soccer	running	0.1615	251	173	685	0.3493 mph	634	Tony	-0.0257
+5	672 m/(s^2)	0.4732	boxing	soccer	0.1569	798	229	570	0.5818 mph	605	Fabrice	0.6431
+1	943 m/(s^2)	0.7863	volleyball	badminton	0.6583	281	624	676	1.0017 mph	1167	Lise	0.6897
+2	243 m/(s^2)	0.4876	football	track & field	0.5844	617	968	594	0.203 mph	623	Reilly	0.9534
+3	610 m/(s^2)	0.1282	baseball	baseball	0.5071	50	199	344	0.1394 mph	764	Andrew	0.7181
+4	529 m/(s^2)	0.719	tennis	running	0.0986	378	403	555	0.2621 mph	916	Tony	0.2483
+6	104 m/(s^2)	0.9599	running	golf	0.5345	1076	583	8	0.5242 mph	-178	Inan	0.5533
+5	1048 m/(s^2)	None	motor sports	Boxing, Soccer	0.2153	690	327	344	0.6802 mph	None	Fabrice	0.4198
+1	857 m/(s^2)	0.9345	volleyball	football	0.6738	286	722	731	0.7996 mph	896	Lise	0.6227
+6	74 m/(s^2)	0.9277	running	golf	0.6897	914	649	87	0.6464 mph	140	Inan	0.4566
+0	87 m/(s^2)	0.259	?	volleyball	0.8467	470	935	641	0.9841 mph	187	Vani	0.0555
+1	955 m/(s^2)	0.712	volleyball	football	0.6209	276	515	1078	0.6511 mph	928	Lise	0.799
+4	519 m/(s^2)	0.8302	TENNIS	running	0.1705	320	292	760	0.484 mph	897	Tony	0.161
+6	-200 m/(s^2)	0.9154	golf	baseball	0.6994	1031	568	-92	0.6021 mph	90	Inan	0.3958
+4	653 m/(s^2)	0.6726	tennis	running	0.0148	51	290	555	0.387 mph	856	Tony	0.0968
+3	623 m/(s^2)	-0.0553	baseball	baseball	0.4082	61	-51	332	0.3955 mph	780	Michael	0.9176
+2	340 m/(s^2)	0.258	basketball	basketball	0.7301	862	944	752	-0.0201 mph	518	Reilly	0.9276
+3	701 m/(s^2)	0.0137	baseball	badminton	0.1882	-142	297	364	0.1342 mph	926	Andrew	0.7219
+3	485 m/(s^2)	0.1944	baseball	BASEBALL	0.3191	135	-8	295	0.2623 mph	824	Eriq	0.7046
+3	708 m/(s^2)		baseball	baseball	0.4731	-55	-35	139	0.3096 mph	749	ERIQ	0.6543
